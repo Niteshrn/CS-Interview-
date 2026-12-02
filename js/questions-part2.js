@@ -1,5 +1,5 @@
 // SEBI Regulations for Listed Entity Compliances
-// LODR 2015, PIT 2015, SAST 2011, ICDR 2018, Buyback 2018, SBEB 2021, Delisting 2021
+// Format: Sections/Regulations Involved -> Step-Wise Procedure -> Amendments (Earlier vs. Now) -> Summary -> Junior/Senior -> Red Flags
 
 export const QUESTIONS_PART2 = [
   {
@@ -16,16 +16,33 @@ export const QUESTIONS_PART2 = [
       'What happens if a material event occurs inside an unlisted subsidiary or involves an agreement entered into by a promoter binding the listed entity?'
     ],
     answer: {
+      sectionsInvolved:
+        'Regulations 30, 30(11), 30A & Schedule III Part A (Para A & Para B) of SEBI (LODR) Regulations, 2015 (amended July 2023 & Dec 2024); SEBI Master Circular on LODR.',
+      stepByStep: [
+        'Receive escalation of potential event from KMP/Senior Management/Subsidiary.',
+        'Check Schedule III Part A Para A (acquisition, fraud/default by KMP/promoter, auditor/ID resignation, winding-up): if listed in Para A, it is DEEMED MATERIAL (skip threshold test!).',
+        'If it falls in Para B, apply mandatory quantitative materiality threshold (lowest of: 2% of Turnover, 2% of Net Worth, OR 5% of 3-year average absolute PAT/loss per last audited CFS).',
+        'Determine exact disclosure clock: (a) 30 MINUTES from Board Meeting closure for dividends, buyback, financial results, fundraising, bonus (3 hours if closed post-trading hours & >3 hrs before next trading day); (b) 12 HOURS for events emanating WITHIN the entity; (c) 24 HOURS for external events (orders, litigation, Reg 30A promoter agreements).',
+        'For Top 100/250 entities: if mainstream media rumor causes Material Price Movement (MPM), confirm/deny/clarify within 24 hours of MPM trigger (Reg 30(11)).',
+        'Upload disclosure on NSE NEAPS / BSE Listing Centre AND post on company website u/r 46 within 2 working days (keep on website >= 5 years).'
+      ],
+      amendments: [
+        {
+          topic: 'Objective Quantitative Materiality & 3-Tier Timelines (LODR 2nd Amendment, July 2023 & Dec 2024)',
+          earlier: 'Materiality was subjective ("in the opinion of the Board"), and Reg 30 allowed a flat 24 hours for almost all non-Board events.',
+          now: 'Mandatory 2% Turnover / 2% Net Worth / 5% 3-yr avg PAT threshold introduced; flat 24-hour rule split into 30 minutes (Board outcomes, or 3 hrs after market hours per Dec 2024) / 12 hours (internal events) / 24 hours (external events); Reg 30A added for promoter agreements; Reg 30(11) rumor verification tied to Material Price Movement.'
+        }
+      ],
       summary:
-        'Para B events of Schedule III Part A are tested against quantitative materiality thresholds (lowest of: 2% of Turnover, 2% of Net Worth, or 5% of 3-year average PAT/loss). Disclosure deadlines: (1) Within 30 MINUTES of closure of Board Meeting for financial results, dividends, buyback, fundraising, bonus, etc.; (2) Within 12 HOURS for events emanating from WITHIN the listed entity; (3) Within 24 HOURS for events NOT emanating from within the listed entity (e.g., third-party litigation, regulatory orders, agreements by promoters under Para A Clause 5A).',
+        'Para B uses lowest of 2% Turnover, 2% Net Worth, or 5% 3-yr avg PAT; Para A is deemed material. Clocks: 30 min (Board outcome / 3 hrs after-hours), 12 hrs (internal events), 24 hrs (external events & Reg 30A).',
       statutoryBasis:
-        'Regulation 30, 30(11), 30A & Schedule III Part A (Para A & Para B) of SEBI (LODR) Regulations, 2015 (as amended in July 2023 & Dec 2024); SEBI Master Circular on LODR.',
+        'SEBI LODR Reg 30, 30(11), 30A & Schedule III Part A (Para A & Para B).',
       juniorAngle:
-        'Track the 3 clocks carefully: (a) 30 minutes from Board Meeting conclusion (note: 3 hours if Board meeting closes after normal trading hours but >3 hours before next trading day starts, per 2024 amendment!); (b) 12 hours (internal events like KMP resignation, key agreements); (c) 24 hours (external events like tax demand/SCN from authorities). Also remember Para A events (acquisition, fraud/default by KMP/promoter, resignation of auditor/ID, winding-up) are DEEMED material—NO materiality threshold test applies!',
+        'Track 30-min, 12-hr, and 24-hr clocks separately; remember Reg 30A gives Promoters/KMPs 2 working days to notify listed entity of control/management agreements.',
       seniorAngle:
-        'High-stakes compliance nuances: (1) Reg 30(11) Rumor Verification applies to Top 100 (and Top 250) listed entities—must confirm/deny/clarify market rumors reported in mainstream media within 24 hours of trigger of Material Price Movement (MPM), NOT automatically on every rumor! (2) Reg 30A: Promoters, directors, KMPs, senior management must inform the listed entity within 2 working days of agreements impacting management/control (even if listed entity is NOT a party!), and entity discloses within 24 hours; (3) Senior Management/KMP/Director must escalate potential events promptly under the Board-approved Materiality Policy so the CS/CEO/CFO can assess materiality objectively.',
+        'Embed automated threshold trackers with Finance/Legal so tax demands, litigation, and subsidiary events trigger escalation immediately rather than discovering them at quarter-end.',
       redFlags:
-        'Applying the 2%/5% quantitative materiality test to Para A items (Para A items are ALWAYS material regardless of rupee amount!); quoting the old uniform "24 hours" deadline instead of the 30 min / 12 hr / 24 hr three-tier timeline.'
+        'Applying the 2%/5% quantitative test to Para A items; quoting the old uniform 24-hour timeline for internal agreements.'
     },
     freeSource: 'SEBI (LODR) Regulations 2015 & Schedule III (sebi.gov.in)'
   },
@@ -43,16 +60,39 @@ export const QUESTIONS_PART2 = [
       'Can a Related Party shareholder vote FOR a Material RPT resolution if it favors minority shareholders?'
     ],
     answer: {
+      sectionsInvolved:
+        'Regulations 2(1)(zb), 2(1)(zc), 23(1), 23(1A), 23(2), 23(4), 23(5), 23(9) of SEBI (LODR) Regulations, 2015; Sections 177 & 188 of Companies Act, 2013; Ind AS 24.',
+      stepByStep: [
+        'Map Related Parties broadly: Sec 2(76) + Ind AS 24 + Promoter/Promoter Group + any person/entity holding >=10% equity shares (Reg 2(1)(zb)).',
+        'Check "Purpose & Effect" anti-avoidance rule (Reg 2(1)(zc)): Even a contract with an unrelated third party becomes an RPT if its purpose & effect benefits a Related Party!',
+        'Check Subsidiary RPT trigger (Reg 23(2)(b)/(c)): If an unlisted subsidiary enters an RPT (exceeding 10% of the SUBSIDIARY\'s standalone turnover) where the listed parent isn\'t even a party, obtain PRIOR approval of the listed parent\'s Audit Committee!',
+        'Place full Industry Standards / SEBI-prescribed RPT dossier before Audit Committee: ONLY Independent Directors on the Audit Committee vote to approve (omnibus approval valid max 1 year, <= Rs. 1 Cr if unquantified).',
+        'Test Materiality (Reg 23(1) & (1A)): If transaction(s) in a FY exceed Rs. 1,000 Cr OR 10% of annual consolidated turnover (whichever is LOWER) — OR Brand/Royalty > 5% of consolidated turnover — obtain PRIOR Shareholder Approval.',
+        'At GM/Postal Ballot: Enforce Reg 23(4) — NO Related Party shall vote TO APPROVE (whether related to that specific transaction or not!).',
+        'Submit half-yearly RPT disclosures u/r 23(9) on the SAME day as publication of financial results (or Integrated Governance Filing post-Dec 2024).'
+      ],
+      amendments: [
+        {
+          topic: 'Rs. 1,000 Cr Materiality Cap, >=10% Shareholder = RP & Subsidiary RPTs (LODR 6th Amendment 2021, effective Apr 2022/2023)',
+          earlier: 'Material RPT was purely 10% of consolidated turnover (no Rs. 1,000 Cr cap), >=10% non-promoter investors were not RPs, and subsidiary-to-third-party RPTs were outside parent Audit Committee.',
+          now: 'Materiality lowered to Rs. 1,000 Cr OR 10% consolidated turnover (whichever is lower); >=10% holders are RPs; only IDs in Audit Committee can approve; subsidiary RPTs >10% of subsidiary standalone turnover need parent Audit Committee prior approval.'
+        },
+        {
+          topic: 'Ratification up to Rs. 1 Cr & Remuneration/Retail Exclusions (LODR 3rd Amendment, Dec 2024)',
+          earlier: 'No explicit LODR Audit Committee ratification clause existed.',
+          now: 'Audit Committee IDs can ratify inadvertent RPTs up to Rs. 1 Cr within 3 months subject to disclosures; statutory remuneration/sitting fees and uniform retail purchases clarified as excluded.'
+        }
+      ],
       summary:
-        'LODR Reg 23 is vastly broader than Sec 188: (1) "Related Party" includes Sec 2(76), Ind AS 24 parties, AND any promoter/promoter group member or >=10% shareholder; (2) "RPT" includes ANY transfer of resources/services/obligations regardless of price, AND transactions with an unrelated third party if the purpose and effect is to benefit a related party; (3) A transaction between a subsidiary and an unrelated party (or another RP) exceeding 10% of the SUBSIDIARY\'s standalone turnover requires PRIOR approval of the listed parent\'s Audit Committee; (4) Material RPT (> Rs. 1,000 Cr OR 10% of annual consolidated turnover, whichever is LOWER) requires PRIOR shareholder approval where NO related party can vote to approve (whether RP to that transaction or not!).',
+        'LODR Reg 23 captures >=10% holders, "purpose & effect" third-party deals, and subsidiary RPTs (>10% of subsidiary standalone turnover). Material RPTs (> Rs. 1,000 Cr or 10% consolidated TO, whichever lower) need prior GM approval where NO related party can vote in favor.',
       statutoryBasis:
-        'Regulation 2(1)(zb), 2(1)(zc), 23 of SEBI (LODR) Regulations, 2015; SEBI Circular on RPT Disclosure Formats (Industry Standards Forum RPT norms).',
+        'SEBI LODR Reg 2(1)(zb), 2(1)(zc), 23 | Sec 177, 188.',
       juniorAngle:
-        'Checklist: (1) Only INDEPENDENT DIRECTORS on the Audit Committee can approve RPTs (Reg 23(2)); (2) Omnibus approval valid for max 1 financial year (capped at Rs. 1 Cr per transaction if details unavailable); (3) Half-yearly RPT disclosures to Stock Exchange on the SAME day as publication of financial results (Reg 23(9)); (4) Remember Brand Usage / Royalty payments to related parties exceeding 5% of annual consolidated turnover also trigger Material RPT shareholder approval (Reg 23(1A)).',
+        'Remember Reg 23(5) exemptions: transactions between listed parent & WOS, or between two WOSs whose accounts are consolidated.',
       seniorAngle:
-        'Explain the critical traps: (a) Under Reg 23(4), NO related party shall vote TO APPROVE a material RPT resolution—whether the entity is a related party to that particular transaction or not! (Note: An RP CAN vote against, or abstain, but cannot vote in favor—contrast this with Sec 188 where only RPs cannot vote at all, and only if it is a Sec 188 contract!); (b) Exempted transactions under Reg 23(5): Transactions between two WOSs whose accounts are consolidated, or between holding & WOS (except when subsidiary is not WOS); (c) Under Dec 2024 LODR amendments, remuneration/sitting fees to directors/KMPs (if not material) and retail purchases on uniform terms get clearer exclusions, and ratification of RPTs up to Rs. 1 Cr within 3 months by Audit Committee IDs is permitted under strict conditions.',
+        'Distinguish Sec 188 (only concerned RP cannot vote at all) vs LODR Reg 23(4) (ANY RP of the entity cannot vote TO APPROVE, though they can vote against).',
       redFlags:
-        'Saying only the concerned Related Party is barred from voting under Reg 23(4) (ALL related parties of the listed entity are barred from voting to approve!); forgetting the 10% standalone turnover trigger for subsidiary-level RPTs.'
+        'Saying only the transacting Related Party is barred from voting u/r 23(4); missing the 10% standalone turnover trigger at the subsidiary level.'
     },
     freeSource: 'SEBI (LODR) Regulations 2015 Reg 23 & SEBI RPT Circulars (sebi.gov.in)'
   },
@@ -70,16 +110,38 @@ export const QUESTIONS_PART2 = [
       'What happens if a promoter group person who is a relative of the MD is appointed as Chairperson—does the Board need 1/3rd or 1/2 Independent Directors?'
     ],
     answer: {
+      sectionsInvolved:
+        'Regulations 17, 17(1A), 17(1C), 17(1D), 17A, 25(2A), 25(6), 25(11) of SEBI (LODR) Regulations, 2015; Section 149 & Schedule IV of Companies Act, 2013.',
+      stepByStep: [
+        'Verify Minimum Strength & Gender: >= 6 directors (Top 2,000 entities); >= 50% Non-Executive Directors; >= 1 Woman Director (Top 1,000 entities: >= 1 Woman INDEPENDENT Director).',
+        'Verify Independent Director Ratio (Reg 17(1)(b)): At least 1/3rd IDs if Chairperson is Non-Executive AND not a Promoter/related to Promoter or Board/senior management; otherwise at least 1/2 (50%) IDs!',
+        'Verify Age & Directorship Caps: Special Resolution u/r 17(1A) before appointing/continuing NED >= 75 years; max 7 listed directorships u/r 17A (max 3 IDships if MD/WTD in any listed co).',
+        'Obtain Shareholder Approval (Reg 17(1C) & 25(2A)): Next GM OR within 3 months from Board appointment (earlier) — and MANDATORY SPECIAL RESOLUTION for ID appointment, reappointment, or removal!',
+        'Enforce 5-Year Continuation Rule (Reg 17(1D)): No permanent Board seat! Every director (not retiring by rotation/nominee) must get shareholder approval at least once every 5 years.',
+        'Fill Casual Vacancy: Under Reg 17(1E) & 25(6), fill any ID or Board composition vacancy within 3 MONTHS (no "next board meeting" excuse!).'
+      ],
+      amendments: [
+        {
+          topic: 'Special Resolution for IDs & 3-Month Ratification (LODR 3rd Amendment 2021, effective Jan 2022)',
+          earlier: 'ID appointment u/s 149 needed only an Ordinary Resolution for the first 5-year term, and casual vacancies could wait until the next GM.',
+          now: 'Reg 25(2A) mandates Special Resolution even for first-term ID appointment/removal; Reg 17(1C) caps Board-appointed director ratification at 3 months or next GM (earlier); Reg 25(11) imposes 1-year cooling-off before an outgoing ID becomes ED/WTD in group!'
+        },
+        {
+          topic: 'Ban on Permanent Board Seats (Reg 17(1D), July 2023) & Strict 3-Month Vacancy Rule (Reg 17(1E))',
+          earlier: 'Promoters/founders could hold permanent non-rotational directorships via AOA.',
+          now: 'Reg 17(1D) mandates shareholder approval at least once every 5 years for all directors (except Court/NCLT/RBI/Statutory nominees); Reg 17(1E) enforces hard 3-month cap to fill any Reg 17/18/19/20/21 composition vacancy.'
+        }
+      ],
       summary:
-        'Under LODR Reg 17: Board must have >=50% Non-Executive Directors and at least 1 Woman Director (Top 1,000 entities: at least 1 Woman INDEPENDENT Director). If Chairperson is Non-Executive (and NOT a promoter or related to promoter/board/top management), at least 1/3rd IDs; if Executive Chairperson OR Non-Exec Chairperson who IS a promoter/related to promoter, at least 1/2 (50%) IDs! Top 2,000 entities need minimum 6 directors. Max listed directorships: 7 (and max 3 IDships if serving as WTD/MD in any listed entity). ID vacancy must be filled within 3 months.',
+        '>=50% NEDs, >=1 Woman ID (Top 1,000), >=6 directors (Top 2,000), 1/3rd or 1/2 IDs depending on Chairperson link to Promoter. All appointments need ratification within 3 months; IDs need Special Resolution; vacancies must be filled within 3 months.',
       statutoryBasis:
-        'Regulations 17, 17A, 25 of SEBI (LODR) Regulations, 2015; Section 149 & Schedule IV of Companies Act, 2013.',
+        'SEBI LODR Reg 17, 17(1A)-(1E), 17A, 25 | Sec 149.',
       juniorAngle:
-        'Check: (1) Reg 17(1A): Non-Executive Director >=75 years needs SPECIAL Resolution (both initial appointment and continuation!); (2) Reg 17(1C): Any Board appointment/reappointment needs shareholder approval at NEXT general meeting OR within 3 months from date of appointment, whichever is earlier (and special rule for IDs u/r 25(2A): appointment/reappointment/removal of ID requires SPECIAL Resolution!); (3) Reg 17(2): At least 4 Board meetings a year, max gap 120 days; quorum (Top 2,000) is 1/3rd or 3 directors, whichever is higher, including at least 1 ID!',
+        'Check Top 2,000 Board quorum: 1/3rd or 3 directors (higher), including at least 1 Independent Director (Reg 17(2A)).',
       seniorAngle:
-        'Key traps: (1) Under Reg 25(6) read with Reg 17(1E), any vacancy in the office of an ID (whether by resignation, removal, or expiry) must be filled within 3 months (even if the board still meets minimum ID ratio, unless board strength/ID threshold compliance without filling is specifically documented—safe compliance is always fill within 3 months, and note Reg 25(6) removes the old "next board meeting or 3 months whichever is later" loophole for IDs); (2) If an ID resigns, Schedule III Para A Clause 7B requires detailed reasons + confirmation from ID within 7 days that there are no other material reasons, and the ID faces a 1-year cooling-off period before becoming an ED/WTD in the listed entity, holding, subsidiary, or associate (Reg 25(11))!',
+        'If an ID resigns, Schedule III Para A Clause 7B requires detailed reasons + ID\'s written confirmation within 7 days that there are no other material reasons.',
       redFlags:
-        'Forgetting Top 2,000 quorum requires "3 directors (not 2!) including 1 ID"; missing the 3-month outer limit for shareholder ratification of director appointments under Reg 17(1C) and Special Resolution requirement for IDs under Reg 25(2A).'
+        'Quoting 2 directors quorum instead of 3 (including 1 ID) for Top 2,000; forgetting Reg 25(2A) Special Resolution for first-term IDs or Reg 17(1D) 5-year continuation.'
     },
     freeSource: 'SEBI (LODR) Regulations 2015 Reg 17, 17A, 25 (sebi.gov.in)'
   },
@@ -97,16 +159,38 @@ export const QUESTIONS_PART2 = [
       'A Designated Person bought 1,000 shares 4 months ago and now wants to sell 500 shares after obtaining pre-clearance. Can you grant pre-clearance?'
     ],
     answer: {
+      sectionsInvolved:
+        'Regulations 2(1)(n), 3(2A), 3(2B), 3(5), 3(6), 4, 5, 7, 9 & Schedule B of SEBI (Prohibition of Insider Trading) Regulations, 2015.',
+      stepByStep: [
+        'Classify information as UPSI u/r 2(1)(n) (draft financial results are deemed UPSI) and verify sharing falls under the Board-approved "Legitimate Purpose" Policy (Reg 3(2A)).',
+        'Serve formal Confidentiality / Non-Disclosure Notice u/r 3(2B) on the tax consultant & Big 4 team making them "Insiders" bound by PIT.',
+        'Record entry IMMEDIATELY in internal tamper-proof Structured Digital Database (SDD) u/r 3(5): nature of UPSI, date/time, sender name/PAN, and recipient name/PAN (never Excel; never outsourced!; retain >= 8 years u/r 3(6)).',
+        'Enforce Trading Window closure from end of quarter until 48 hours after declaration of financial results (Schedule B Clause 4).',
+        'When any Designated Person applies for Pre-Clearance: check (a) Trading Window is open; (b) no UPSI possession; (c) value vs Code threshold; (d) NO opposite transaction (Contra-Trade) within 6 months (Schedule B Clause 10)!',
+        'If an inadvertent contra-trade occurs, disgorge entire profits to SEBI Investor Protection and Education Fund (IPEF).'
+      ],
+      amendments: [
+        {
+          topic: 'SDD Compliance Certificate & Non-Tampering Mandate (2020-2022 SEBI/Exchange Circulars)',
+          earlier: 'Many companies tracked UPSI sharing informally in Excel spreadsheets or Word tables.',
+          now: 'SDD must be an internal tamper-proof database with timestamping & audit trails (Excel strictly fails); listed companies file quarterly SDD Compliance Certificates (verified by PCS if non-compliant) with Exchanges.'
+        },
+        {
+          topic: 'Trading Plan Reform (SEBI PIT Amendment, June 2024 - w.e.f. Sept 2024)',
+          earlier: 'Reg 5 Trading Plans had a rigid 6-month cooling-off period, 12-month minimum duration, and zero flexibility on price limits, making them virtually unused.',
+          now: 'Cooling-off reduced from 6 months to 120 days; minimum 12-month plan duration & black-out overlap restrictions removed; upper/lower price limits (+-20%) permitted!'
+        }
+      ],
       summary:
-        'Sharing draft financial results (UPSI u/r 2(1)(n)) with external consultants must be strictly for "Legitimate Purpose" under the Board-approved policy (Reg 3(2A)). Before/upon sharing, they become "Insiders" and must receive due notice of confidentiality (Reg 3(2B)), AND the Compliance Officer must log the sender, recipient (with PAN/identifier), nature of UPSI, and timestamp into a tamper-proof Structured Digital Database (SDD) with audit trails, maintained internally (NOT outsourced, and NOT in Excel!).',
+        'Draft financials = UPSI -> check Legitimate Purpose -> serve Reg 3(2B) notice -> log immediately in internal non-Excel tamper-proof SDD (8-yr retention) -> keep Trading Window closed till 48 hrs post-results -> enforce 6-month contra-trade bar.',
       statutoryBasis:
-        'Regulations 2(1)(n), 3, 4, 5, 7, 9 & Schedule B of SEBI (Prohibition of Insider Trading) Regulations, 2015; SEBI SDD FAQs & Stock Exchange SDD Compliance Certificate.',
+        'SEBI (PIT) Reg 2(1)(n), 3, 4, 5, 7, 9 & Schedule B.',
       juniorAngle:
-        'Routine PIT duties: (1) Trading Window closes from end of every quarter until 48 hours after declaration of financial results (Schedule B Clause 4); (2) Maintain Designated Persons (DPs) list (Promoters, Directors, KMPs, functional heads, 2-level below CEO employees, material subsidiary employees, and their Immediate Relatives + Material Financial Relationships); (3) Pre-clearance threshold check per Code of Conduct; (4) Reg 7(2) continual disclosure (> Rs. 10 Lakh traded value in a calendar quarter) within 2 trading days to company -> 2 trading days to Exchange (now automated via System Driven Disclosures for equities/debt).',
+        'Remember Reg 7(2) > Rs. 10 Lakh calendar-quarter disclosure (2 trading days) is automated for equity/debt via System Driven Disclosures (SDD-2) once DP PANs are uploaded to Depositories.',
       seniorAngle:
-        'Catch the interviewer\'s traps: (1) Why NOT Excel? Reg 3(5) mandates SDD must be maintained internally with adequate internal controls, checks such as time-stamping and audit trails to ensure non-tampering—Excel is editable and fails SEBI/Exchange inspection; (2) SDD data must be preserved for at least 8 years (or longer if investigation is pending); (3) Contra-trade trap: Under Schedule B Clause 10, a Designated Person CANNOT execute a contra-trade (buy then sell, or sell then buy) within 6 months! Even as Compliance Officer, you can relax it only in exceptional circumstances (e.g., personal emergency) recorded in writing, AND any profits from an inadvertent contra-trade MUST be disgorged to SEBI Investor Protection and Education Fund (IPEF)! (4) Also check Trading Plan u/r 5 (2024 amended: cooling-off reduced from 6 months to 120 days!).',
+        'ESOP exercise is exempt from contra-trade and trading window closure, BUT sale of shares acquired via ESOP triggers the 6-month contra-trade lock against buying shares!',
       redFlags:
-        'Saying SDD can be stored on a third-party cloud SaaS without internal database control or in Excel; allowing a contra-trade within 6 months casually; forgetting that ESOP exercise is exempt from contra-trade restrictions (though sale of ESOP shares triggers the 6-month clock for buying!).'
+        'Allowing Excel for SDD; waiving the 6-month contra-trade rule casually; missing IPEF disgorgement.'
     },
     freeSource: 'SEBI (PIT) Regulations 2015 & SEBI Comprehensive FAQs (sebi.gov.in)'
   },
@@ -124,16 +208,33 @@ export const QUESTIONS_PART2 = [
       'What are the key conditions to claim inter-se transfer exemption under Regulation 10(1)(a)?'
     ],
     answer: {
+      sectionsInvolved:
+        'Regulations 3(1), 3(2), 3(3), 4, 10(1)(a), 10(5), 10(6), 10(7), 29, 31 of SEBI (SAST) Regulations, 2011.',
+      stepByStep: [
+        'Check initial holding: 28% falls in the >=25% to <75% creeping acquisition band under Reg 3(2).',
+        'Apply GROSS Acquisition Rule (Reg 3(2) Explanation): Sum ALL acquisitions during the FY without deducting sales/disposals (4% + 2% + 2% = 8% gross!).',
+        'Test Reg 10(1)(a) Inter-Se Exemption for Promoter B -> Promoter C (2%): Valid ONLY if (a) between immediate relatives / >=3-yr named promoters / group cos; (b) price <= 25% above 60-day VWAP; (c) 4 working days PRIOR intimation u/r 10(5) filed!',
+        'Recompute non-exempt gross acquisition: Even if the 2% inter-se transfer is exempt, 4% (Promoter A) + 2% (Promoter D) = 6% > 5% ceiling -> MANDATORY OPEN OFFER TRIGGERED u/r 3(2)!',
+        'Check individual trigger u/r 3(3): Ensure no single promoter individually crossed 25% or 5% creeping either.',
+        'File Reg 29(2) (>=2% change) within 2 working days, Reg 10(6) within 4 working days, and Reg 10(7) SEBI report within 21 working days (with fee).'
+      ],
+      amendments: [
+        {
+          topic: 'System Driven Disclosures & Promoter Encumbrance Expansion (SAST Amendments 2019 & 2021)',
+          earlier: 'Reg 31 covered traditional share pledges, and Reg 29/31 relied purely on manual filings.',
+          now: 'Reg 31 covers ALL encumbrances (pledge, lien, non-disposal undertaking/NDU, negative lien/covenant) + annual Reg 31(4) declaration within 7 working days of FY end + Reg 31(1)/(2) triggers if promoter encumbrance crosses 50% of promoter holding or 20% of total share capital; Reg 29 disclosures automated for SDD.'
+        }
+      ],
       summary:
-        'YES—an Open Offer under Reg 3(2) MAY be triggered if gross acquisitions exceed 5%! Under SEBI SAST Reg 3(2), creeping acquisition is capped at 5% in a financial year on a GROSS basis (ignoring sales/disposals!), unless inter-se transfer between qualifying promoters complies with Reg 10(1)(a) exemption! Here: Promoter A bought 4% + Promoter C bought 2% (inter-se) + Promoter D bought 2% = 8% gross! Even if the 2% inter-se transfer qualifies for Reg 10(1)(a) exemption (reducing non-exempt gross acquisition to 4% + 2% = 6%), 6% STILL exceeds the 5% creeping limit!',
+        'YES—Open Offer is triggered! Reg 3(2) 5% creeping limit is measured on a GROSS basis (ignoring sales). Even if the 2% inter-se transfer is Reg 10(1)(a) exempt, 4% + 2% = 6% breaches the 5% cap.',
       statutoryBasis:
-        'Regulations 3(1), 3(2), 3(3), 4, 10(1)(a), 29, 31 of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011.',
+        'SEBI (SAST) Reg 3(1)-(3), 4, 10(1)(a), 10(5)-(7), 29, 31.',
       juniorAngle:
-        'Key SAST thresholds: (1) Reg 3(1): Initial Open Offer trigger at >=25% voting rights; (2) Reg 3(2): >=25% to <75% (MPS cap) -> max 5% creeping per FY; (3) Reg 4: Acquisition of Control (triggers Open Offer regardless of shareholding %!); (4) Reg 29(1): Disclosure on crossing 5% within 2 working days; (5) Reg 29(2): Change of >=2% (for >=5% holders) within 2 working days; (6) Reg 31: Promoter Encumbrance (pledge, NDU, lien, negative lien!) disclosure within 7 working days (plus Reg 31(4) annual declaration within 7 working days of FY end).',
+        'Memorize SAST clocks: Reg 29(1)/(2) = 2 working days; Reg 10(5) prior notice = 4 working days BEFORE transfer; Reg 10(6) = 4 working days post; Reg 10(7) = 21 working days; Reg 31 = 7 working days.',
       seniorAngle:
-        'Deep SAST nuances: (1) Reg 3(2) Explanation explicitly prohibits netting off sales against acquisitions ("gross acquisitions" rule); (2) Even an individual acquirer within a 25%+ promoter group triggers Reg 3(3) if their individual acquisition crosses 25% or 5% creeping! (3) Reg 10(1)(a) Inter-se Transfer Exemption requires: (a) transfer between immediate relatives, OR promoters named as promoters in shareholding pattern for >=3 years prior to transfer, OR group companies; (b) price NOT exceeding 25% above 60-day VWAP; (c) 4 working days PRIOR intimation to stock exchanges in Form Reg 10(5) and post-transfer report under Reg 10(6) (within 4 working days) & Reg 10(7) to SEBI (within 21 working days with fee).',
+        'Before any promoter group acquisition, build a rolling FY Gross Acquisition Ledger inside Secretarial so Treasury/Promoters never accidentally breach 5% via multiple small tranches.',
       redFlags:
-        'Netting off Promoter B\'s 2% sale against purchases (4% - 2% + 2% = 4% is WRONG under SAST!); missing the 4 working days prior intimation requirement to claim Reg 10(1)(a) exemption.'
+        'Netting off Promoter B\'s 2% sale (4% - 2% + 2% = 4%); missing the 4 working days PRIOR intimation under Reg 10(5).'
     },
     freeSource: 'SEBI (SAST) Regulations 2011 & SEBI Takeover FAQs (sebi.gov.in)'
   },
@@ -151,16 +252,31 @@ export const QUESTIONS_PART2 = [
       'Can a listed entity dispose of shares in a material subsidiary reducing its holding below 50% by just a Board Resolution?'
     ],
     answer: {
+      sectionsInvolved:
+        'Regulations 16(1)(c), 24(1)-(6), 24A(1), 46(2)(h) of SEBI (LODR) Regulations, 2015.',
+      stepByStep: [
+        'Test 10% Material Subsidiary Threshold annually from audited CFS (Reg 16(1)(c)): Income OR Net Worth > 10% of consolidated income or net worth in immediately preceding accounting year.',
+        'Apply 10% Material Subsidiary Rules: (a) Disclose Policy on website u/r 46; (b) Reg 24(5): Special Resolution needed to dispose of shares reducing holding <=50% or ceasing control; (c) Reg 24(6): Special Resolution needed to sell/dispose/lease >20% of material subsidiary assets in a FY; (d) Reg 24A(1): Secretarial Audit (MR-3) mandatory if incorporated in India.',
+        'Test >20% Threshold (Reg 24(1)): If unlisted subsidiary\'s income OR net worth > 20% of consolidated income/net worth, appoint at least ONE Independent Director of the listed parent onto that subsidiary\'s Board (applies to BOTH Indian AND Foreign unlisted subsidiaries!).',
+        'Apply General Unlisted Subsidiary Rules (Reg 24(2)-(4) — applies to ALL unlisted subsidiaries, even <10%!): (a) Parent Audit Committee reviews financial statements & investments; (b) Subsidiary Board minutes placed before parent Board; (c) Statement of "significant transactions/arrangements" (>10% of that subsidiary\'s revenue/expense/asset/liability) placed before parent Board.'
+      ],
+      amendments: [
+        {
+          topic: 'Material Subsidiary Threshold Cut from 20% to 10% (Kotak Committee / LODR Amendment, Apr 2019)',
+          earlier: 'Material Subsidiary was defined at >20% of consolidated income or net worth for all obligations.',
+          now: 'Material Subsidiary threshold lowered to >10% (triggering Reg 24(5)/(6) SR and Reg 24A Indian subsidiary MR-3), while Reg 24(1) parent-ID-on-subsidiary-Board stayed at >20% (explicitly covering foreign subsidiaries too).'
+        }
+      ],
       summary:
-        'Under Reg 16(1)(c), a "Material Subsidiary" is a subsidiary whose income OR net worth exceeds 10% of the consolidated income or net worth of the listed entity and its subsidiaries in the immediately preceding accounting year. However, the mandatory appointment of a listed entity\'s Independent Director on an unlisted subsidiary\'s board (Reg 24(1)) triggers ONLY at a higher threshold of >20% of consolidated income or net worth (and applies to BOTH Indian and foreign unlisted subsidiaries!).',
+        '10% of consolidated income/net worth = Material Subsidiary (Reg 24(5)/(6) SR + Reg 24A MR-3 for Indian cos). >20% = Parent ID on subsidiary Board (both Indian AND Foreign subsidiaries!).',
       statutoryBasis:
-        'Regulations 16(1)(c), 24, 24A of SEBI (LODR) Regulations, 2015.',
+        'SEBI LODR Reg 16(1)(c), 24, 24A.',
       juniorAngle:
-        'Remember the two percentages cleanly: (1) 10% threshold (Reg 16(1)(c) Material Subsidiary): Triggers (a) Policy for determining material subsidiaries on website; (b) Reg 24(5) Special Resolution needed to dispose of shares reducing holding <=50% or ceasing control (unless under Court/NCLT scheme); (c) Reg 24(6) Special Resolution needed to sell/dispose/lease >20% of material subsidiary\'s assets in a FY; (d) Reg 24A Secretarial Audit (MR-3) if incorporated in India. (2) 20% threshold (Reg 24(1)): Listed entity\'s ID must be on the Board of the unlisted material subsidiary (whether in India or abroad!).',
+        'Check subsidiary financials right after Q4 CFS audit every year to update the Material Subsidiary list before Q1 Board Meeting.',
       seniorAngle:
-        'Also recall general unlisted subsidiary obligations under Reg 24(2)-(4) that apply to ALL unlisted subsidiaries (even <10%!): (a) Listed entity\'s Audit Committee reviews financial statements, in particular investments made by unlisted subsidiary; (b) Minutes of Board meetings of unlisted subsidiary are placed at Board meeting of listed entity; (c) Statement of all "significant transactions and arrangements" (>10% of total revenues/expenses/assets/liabilities of that unlisted subsidiary) is periodically brought to listed entity\'s Board. Note: Reg 24(5)/(6) exemptions apply to transactions between two wholly-owned subsidiaries or under IBC resolution plans.',
+        'Note the Reg 24(5)/(6) carve-outs: No Special Resolution needed for transfers between two WOSs or under an approved Court/NCLT scheme or IBC Resolution Plan.',
       redFlags:
-        'Saying Reg 24(1) ID appointment applies at 10% (it is 20%!), or saying it applies only to Indian subsidiaries (Reg 24(1) says "whether incorporated in India or not", whereas Reg 24A Secretarial Audit applies only to Material Unlisted Subsidiaries "incorporated in India"!).'
+        'Saying Reg 24(1) ID appointment triggers at 10% (it is >20%!); saying Reg 24(1) excludes foreign subsidiaries.'
     },
     freeSource: 'SEBI (LODR) Regulations 2015 Reg 16(1)(c), 24, 24A'
   },
@@ -178,16 +294,34 @@ export const QUESTIONS_PART2 = [
       'What is the difference in lock-in period for Promoters versus Non-Promoters under post-2022 ICDR amendments?'
     ],
     answer: {
+      sectionsInvolved:
+        'Chapter V (Regulations 158-170) of SEBI (ICDR) Regulations, 2018 (amended Jan 2022); Sections 42 & 62(1)(c) of Companies Act, 2013; LODR Reg 28(1).',
+      stepByStep: [
+        'Check Eligibility (Reg 159-160): Ensure all existing promoter holdings are 100% demat; confirm NEITHER allottee NOR ANY promoter/promoter group entity sold/transferred shares in the 90 trading days preceding the Relevant Date!',
+        'Fix Relevant Date (Reg 161): 30 days prior to the General Meeting date.',
+        'Compute Floor Price (Reg 164): Higher of 90-trading-day VWAP OR 10-trading-day VWAP preceding Relevant Date. If allotment > 5% of post-issue diluted capital OR change in control, obtain Independent Registered Valuer report u/r 166A (and confirm AOA authorizes it!).',
+        'Convene Board Meeting -> approve issue, Relevant Date, draft GM Notice -> obtain PCS Compliance Certificate u/r 163(2) -> file for In-Principle Approval u/r 28(1) of LODR on day of GM notice dispatch.',
+        'Hold GM -> pass Special Resolution -> file MGT-14 BEFORE circulating PAS-4.',
+        'Collect 100% consideration for equity (or >=25% upfront for warrants, balance 75% within 18 months) in separate bank account; allot within 15 days of SR (or 15 days from last statutory/Exchange approval).',
+        'File PAS-3 (15 days), apply for Listing & Trading Approval, and confirm NSDL/CDSL Lock-in: 18 months for Promoters (up to 20% of post-issue capital; excess 6 months) and 6 months for Non-Promoters.'
+      ],
+      amendments: [
+        {
+          topic: '90/10-Day VWAP Pricing, 18m/6m Lock-in & Reg 166A Valuation (ICDR Amendment, Jan 2022)',
+          earlier: 'Pricing used 26-week / 2-week average highs & lows; Promoter lock-in was 3 years (up to 20%) and Non-Promoter lock-in was 1 year; Reg 159 look-back was 6 months.',
+          now: 'Pricing shifted to 90-trading-day / 10-trading-day VWAP; look-back cut to 90 trading days; lock-in halved to 18 months (Promoters up to 20%) and 6 months (Non-Promoters/excess); Reg 166A Valuation Report mandatory for >5% allotment or change in control.'
+        }
+      ],
       summary:
-        'Chapter V of SEBI (ICDR) 2018 requires: (1) Investor & Promoters must NOT have sold/transferred any equity shares during the 90 trading days preceding the Relevant Date (Reg 159); (2) Special Resolution (valid for allotment within 15 days of SR or statutory approval); (3) Relevant Date = 30 days prior to GM date; (4) Floor price (frequently traded shares): higher of 90-trading-day VWAP or 10-trading-day VWAP preceding Relevant Date (plus Registered Valuer report if change in control or >5% allotment!); (5) 25% upfront consideration for warrants, balance 75% within 18 months; (6) Lock-in: 18 months for Promoters (up to 20% of post-issue capital, excess 6 months) and 6 months for Non-Promoters.',
+        'Relevant Date = 30 days pre-GM; 90-trading-day eligibility lookback; Floor Price = higher of 90/10-trading-day VWAP (+ Reg 166A valuer if >5% or control change); 25% upfront on warrants (18m tenure); Allot in 15 days; Lock-in = 18m Promoter / 6m Non-Promoter.',
       statutoryBasis:
-        'Chapter V (Regulations 158-170) of SEBI (ICDR) Regulations, 2018; Section 42 & 62(1)(c) of Companies Act, 2013; LODR Reg 28(1) In-principle approval.',
+        'SEBI (ICDR) Chapter V Reg 158-170 | Sec 42, 62(1)(c) | LODR Reg 28(1).',
       juniorAngle:
-        'Operational sequence: (1) Check all existing promoter holdings are 100% in DEMAT form (Reg 160(c)); (2) Obtain PCS Compliance Certificate confirming issue complies with ICDR and place it before shareholders & on website (Reg 163(2)); (3) Obtain In-principle approval from Stock Exchanges under LODR Reg 28(1) BEFORE allotment (apply on day of dispatching GM notice); (4) Ensure allotment completed within 15 days of SR (or 15 days from last statutory/regulatory approval); (5) File PAS-3, Listing Approval, and Trading Approval with lock-in confirmation from NSDL/CDSL.',
+        'Do not forget to place the PCS Compliance Certificate u/r 163(2) before shareholders at GM AND publish it on the company website.',
       seniorAngle:
-        'Critical ICDR traps: (1) Under Reg 159(1), if ANY promoter or promoter group entity sold shares in the 90 trading days prior to Relevant Date, the ENTIRE promoter/promoter group becomes ineligible—not just the seller! (2) Watch out for Reg 166A: If the preferential issue results in allotment of >5% of post-issue fully diluted share capital to an allottee (or PACs), OR a change in control, a Valuation Report from an Independent Registered Valuer IS MANDATORY in addition to the 90/10-day VWAP formula, and AOA must expressly permit price determination by valuation report! (3) Compare with QIP (Chapter VI): QIP is only for QIBs, minimum 2/5 allottees, Relevant Date is Board/Committee opening date, and max 5% discount allowed to floor price.',
+        'If ANY promoter group entity sold 1 share in the last 90 trading days, the entire promoter group is disqualified u/r 159—check DP BENPOS & SDD before touching Board agenda!',
       redFlags:
-        'Quoting the pre-2022 26-week/2-week pricing formula (now 90 trading days / 10 trading days!) or the old 3-year/1-year lock-in (now 18 months / 6 months!).'
+        'Quoting the deleted 26-week/2-week pricing rule or 3-year/1-year lock-in; forgetting Reg 166A Valuation Report and AOA check for >5% allotments.'
     },
     freeSource: 'SEBI (ICDR) Regulations 2018 Chapter V (sebi.gov.in)'
   },
@@ -205,16 +339,33 @@ export const QUESTIONS_PART2 = [
       'What if the outgoing promoter continues as a CEO or KMP?'
     ],
     answer: {
+      sectionsInvolved:
+        'Regulation 31A, Regulation 30 & Schedule III of SEBI (LODR) Regulations, 2015 (including 2021 & Dec 2024 amendments).',
+      stepByStep: [
+        'Receive written reclassification request from outgoing promoter with rationale and confirmation of Reg 31A(3)(b) conditions (<=10% voting rights, no control, no special rights, not Board/KMP, not wilful defaulter/fugitive economic offender).',
+        'Verify Entity Readiness (Reg 31A(3)(c)): Listed entity is MPS (25%) compliant, not suspended, and has zero unpaid SEBI/Exchange/Depository dues.',
+        'Disclose receipt of request to Stock Exchanges within 24 hours u/r 30.',
+        'Place before Board of Directors within 60 days (earlier of next Board meeting or 2 months) to record Board views; disclose Board views within 24 hours.',
+        'Follow post-Dec 2024 streamlined sequence: Apply to Stock Exchanges for NOC -> obtain Exchange NOC -> place before Shareholders for Ordinary Resolution (outgoing promoter & related persons cannot vote; exempt if holding <1% or under Open Offer/IBC!) -> disclose final status & update Reg 31 Shareholding Pattern.',
+        'Enforce 3-Year Post-Reclassification Lock: Reclassified promoter must NOT acquire >10% voting rights, special rights, control, or Board/KMP role for at least 3 years post-reclassification (else reverts to Promoter!).'
+      ],
+      amendments: [
+        {
+          topic: 'Streamlined Reclassification Sequence & <1% Exemption (LODR Amendments 2021 & Dec 2024)',
+          earlier: 'Companies had to get Shareholder approval BEFORE applying to Stock Exchanges, and even 0.1% outgoing promoters needed a GM.',
+          now: '2021 exempted <1% outgoing promoters & Open Offer/IBC cases from Shareholder vote; Dec 2024 streamlined the workflow so Board views -> Exchange NOC -> Shareholder approval (within 60 days of NOC) reduces aborted GMs!'
+        }
+      ],
       summary:
-        'Under LODR Reg 31A(3), an outgoing promoter (along with persons related to them) CANNOT hold >10% of total voting rights, CANNOT exercise control directly/indirectly, CANNOT have special rights via shareholder agreement, and CANNOT be represented on the Board or act as KMP—both at the time of application AND for at least 3 years AFTER reclassification (except Board/KMP bar for 3 years post-reclassification).',
+        'Outgoing promoter + related persons cannot hold >10% voting rights, control, special rights, or Board/KMP seat at application AND for 3 years after reclassification. Exempt from GM vote if <1% holding or via Open Offer/IBC.',
       statutoryBasis:
-        'Regulation 31A of SEBI (LODR) Regulations, 2015 (including recent 2024 streamlining amendments).',
+        'SEBI LODR Reg 31A, Reg 30.',
       juniorAngle:
-        'Step-by-step workflow: (1) Outgoing promoter submits written request with rationale & confirmation of Reg 31A(3)(b) compliance; (2) Board reviews & records its views in next Board Meeting (or within 2 months); (3) Note Reg 30 disclosure within 24 hours of request receipt, Board views, Stock Exchange application, and Exchange approval; (4) Shareholder approval by Ordinary Resolution (promoter & related persons cannot vote—Note: Exempt if outgoing promoter + related persons hold <1% voting rights or if reclassification is via Resolution Plan / Open Offer takeover!); (5) Apply to Stock Exchanges within 30 days of shareholder approval (post-2024 streamlined timeline: Board NOC -> Exchange NOC -> Shareholder approval or vice versa per amended Reg 31A).',
+        'Remember ALL 4 Reg 30 disclosures required across the lifecycle: request receipt, Board views, Exchange application, and Exchange approval.',
       seniorAngle:
-        'Watch the traps: (1) Under Reg 31A(3)(c), listed entity must NOT be in default of MPS (25%), trading must not be suspended, and entity must have no outstanding dues to SEBI/Stock Exchanges/Depositories; (2) What if the promoter entity was "wilful defaulter" or "fugitive economic offender"? Disqualified from reclassification! (3) Post-reclassification lock: For 3 years after reclassification, the reclassified person must STILL not hold >10% voting rights or special rights or act as KMP/Director—if they violate this, they automatically revert to Promoter status! (4) Check if an open offer / family settlement agreement exists—disclose under Reg 30A if it binds control.',
+        'Check if there is a family settlement / separation agreement impacting control—it must be disclosed under Reg 30A within 24 hours!',
       redFlags:
-        'Saying 12% shareholder can be reclassified (10% is the hard ceiling u/r 31A(3)(b)(i)!); forgetting that shareholder approval is NOT required if holding is <1% or pursuant to IBC/Open Offer.'
+        'Allowing >10% voting rights (12%) to reclassify; forgetting the 3-year post-reclassification bar on acting as KMP/Director.'
     },
     freeSource: 'SEBI (LODR) Regulations 2015 Reg 31A (sebi.gov.in)'
   },
@@ -232,23 +383,45 @@ export const QUESTIONS_PART2 = [
       'Under SEBI (Delisting) Regulations, 2021, what is the threshold for successful voluntary delisting?'
     ],
     answer: {
+      sectionsInvolved:
+        'SEBI (Buy-Back of Securities) Regulations, 2018 (amended Feb 2023); SEBI (Delisting of Equity Shares) Regulations, 2021 (amended Sept 2024); SEBI (SBEB & Sweat Equity) Regulations, 2021; SEBI (SAST) Reg 10(4).',
+      stepByStep: [
+        'Approve Buyback via Board Resolution (<=10% paid-up equity + free reserves) OR Special Resolution (<=25% total capital + free reserves) + appoint Merchant Banker.',
+        'Publish Public Announcement within 2 working days; fix Record Date; open Escrow Account (25% up to Rs. 100 Cr + 10% above Rs. 100 Cr).',
+        'Reserve 15% of buyback (or entitlement %, higher) for Small Shareholders (holding <= Rs. 2 Lakh value on Record Date).',
+        'Dispatch Letter of Offer within 2 working days of Record Date; keep Tendering Period open 5 working days; complete payment within 5 working days of closure.',
+        'Extinguish shares within 15 days of completion (and transfer nominal value to CRR u/s 69); verify SAST Reg 10(4) passive promoter increase exemption!',
+        'For Delisting: Reach >=90% promoter post-offer shareholding via Reverse Book Building OR Fixed Price Delisting (2024 route).'
+      ],
+      amendments: [
+        {
+          topic: 'Complete Phase-Out of Open Market Stock Exchange Buybacks (Feb 2023 Amendment -> Effective April 1, 2025)',
+          earlier: 'Companies could run 6-month Open Market Buybacks via Stock Exchanges (with min 50%/75% utilization).',
+          now: 'Open Market Buybacks through Stock Exchanges were gradually reduced (66 days -> 22 days) and COMPLETELY PHASED OUT from April 1, 2025! Tender Offer is now the primary exchange buyback route.'
+        },
+        {
+          topic: 'Fixed Price Delisting Route (SEBI Delisting Amendment, Sept 2024)',
+          earlier: 'Voluntary delisting required Reverse Book Building (RBB) price discovery.',
+          now: 'Frequently traded companies can now delist via a Fixed Price offer at >=15% premium over the Floor Price without RBB.'
+        }
+      ],
       summary:
-        'Under SEBI Buyback Regulations (2023 Amendments), Open Market buybacks through Stock Exchanges are phased out completely from April 1, 2025, making Tender Offer the primary route! In a Tender Offer, 15% of the buyback securities (or entitlement %, whichever is higher) is reserved for "Small Shareholders" (holding shares worth <= Rs. 2 Lakh as on Record Date), and Board-approved buybacks up to 10% (capital + free reserves) or Shareholder SR buybacks up to 25% can be executed.',
+        'Open Market Stock Exchange buybacks are phased out from April 1, 2025, making Tender Offer (15% Small Shareholder reservation, 5-day tendering) the main route. Delisting succeeds at >=90% via RBB or the 2024 Fixed Price route (>=15% premium).',
       statutoryBasis:
-        'SEBI (Buy-Back of Securities) Regulations, 2018 (as amended in Feb 2023); SEBI (Delisting of Equity Shares) Regulations, 2021 (including Fixed Price Delisting amendment 2024); SEBI (SBEB & Sweat Equity) Regulations, 2021.',
+        'SEBI Buyback 2018 (2023 amd) | Delisting 2021 (2024 amd) | SBEB 2021.',
       juniorAngle:
-        'Buyback & Delisting basics: (1) Tender Offer requires Escrow Account (25% up to Rs. 100 Cr + 10% above Rs. 100 Cr), Merchant Banker, Public Announcement within 2 working days of Board/SR approval, Letter of Offer within 2 working days of Record Date, Tendering period 5 working days; (2) Delisting (Reg 21): Successful only if promoter post-offer shareholding reaches >=90% of total issued shares (excluding custodians/trusts), via Reverse Book Building (RBB) OR the new 2024 Fixed Price Delisting route (at >=15% premium over floor price for frequently traded shares!).',
+        'Remember Small Shareholder = shareholder holding shares worth <= Rs. 2,00,000 as on Record Date; SBEB Trust secondary market holding capped at 5% (ESOP/SAR) / 2% (Purchase) with max 2% in a FY.',
       seniorAngle:
-        'Strategic insights: (1) Under SEBI SBEB 2021, secondary market acquisition of shares by an Employee Welfare Trust is capped (max 2% in a FY; total trust holding capped at 5% for ESOP/SAR/GEBS/RBS, 2% for Purchase Scheme) and requires separate shareholder approval; (2) Under Buyback Reg 24(i)(e), promoters CANNOT participate in an Open Market buyback, whereas they CAN participate in a Tender Offer if disclosed in Public Announcement; (3) Watch out for SAST Reg 10(4) Buyback Exemption: if a passive increase in promoter voting power crosses 25% or 5% creeping due to a buyback, it is exempt from Open Offer ONLY if the promoter reduces excess within 90 days OR did not vote in favor of the buyback resolution (specific Reg 10(4)(c) conditions apply!).',
+        'Watch SAST Reg 10(4): If a buyback pushes promoter voting power past 25% or 5% creeping, promoter must reduce excess within 90 days UNLESS they did not vote in favor of the buyback AND didn\'t increase control.',
       redFlags:
-        'Recommending Open Market Stock Exchange buyback post-April 2025 without noting its sunset/phase-out; forgetting the SAST Open Offer trap if a promoter\'s % rises passively beyond 5% creeping or 25% during a buyback!'
+        'Advising Open Market Stock Exchange buyback post-April 2025; missing the SAST Reg 10(4) passive breach trap.'
     },
     freeSource: 'SEBI Buyback 2018, Delisting 2021 & SBEB 2021 Regulations (sebi.gov.in)'
   },
   {
     id: 'SEBI-10',
     category: 'SEBI Regulations',
-    subtopic: 'LODR Routine Calendar, HVDLEs & Website Disclosures',
+    subtopic: 'LODR Routine Calendar, Integrated Filing & HVDLEs',
     level: 'Junior CS',
     round: 'Round 1: Statutory & Technical',
     firmFocus: 'Listed Company / Secretarial Practice',
@@ -259,16 +432,37 @@ export const QUESTIONS_PART2 = [
       'What is the consequence of delaying a LODR filing—does SEBI immediately prosecute or is there an SOP fine?'
     ],
     answer: {
+      sectionsInvolved:
+        'Regulations 7, 13, 15(1A), 23, 24A, 27, 31, 33, 34, 44, 46, 52, 62 of SEBI (LODR) Regulations, 2015; SEBI Circular on Integrated Filing (Dec 31, 2024) & SOP Circular.',
+      stepByStep: [
+        'Quarterly (within 21 days — or 30 days under Integrated Filing (Governance)): Reg 13(3) Investor Grievances, Reg 27(2) Corporate Governance Report, Reg 31(1)(b) Shareholding Pattern (Note: Reconciliation of Share Capital Audit u/r 76 DP Regs in 30 days).',
+        'Quarterly/Annual Financials (Reg 33): 45 days (Q1, Q2, Q3) and 60 days (Q4 & Annual Audited) — submitted with Integrated Filing (Financial) including Reg 23(9) RPTs on same day!',
+        'Annual Filings: Reg 34 Annual Report (same day as AGM notice dispatch); Reg 24A ASCR (60 days of FY end); Reg 7(3) & 40(9) compliance certificates (30 days of FY end—note Reg 7(3)/40(9) rationalized under Dec 2024 amendments!).',
+        'Event-Driven: Reg 44(3) Voting Results within 2 WORKING days of GM; Reg 46 Website updates within 2 WORKING days.',
+        'HVDLE Check (Reg 15(1A)): Listed NCDs outstanding >= Rs. 500 Cr (raised/rationalized to Rs. 1,000 Cr under recent SEBI reforms) triggers full Chapter IV Reg 16-27 governance!'
+      ],
+      amendments: [
+        {
+          topic: 'SEBI Integrated Filing System & Compliance Rationalization (LODR Dec 2024 & Circular Dec 31, 2024)',
+          earlier: 'Companies filed Investor Complaints (Reg 13(3)), CG Report (Reg 27(2)), RPTs (Reg 23(9)), and Financials (Reg 33) as separate scattered filings at 21/30/45 days.',
+          now: 'SEBI consolidated them into TWO quarterly filings: Integrated Filing (Governance) within 30 days of quarter end and Integrated Filing (Financial) within 45/60 days, and omitted redundant Reg 7(3) & Reg 40(9) annual certificates!'
+        },
+        {
+          topic: 'Reg 44(3) Voting Results & Reg 27(2) Timelines (2021 Amendments)',
+          earlier: 'Voting results were due in 48 hours and CG Report in 15 days.',
+          now: 'Voting results changed to 2 WORKING days, and CG Report changed from 15 to 21 days (now 30 days via Integrated Filing).'
+        }
+      ],
       summary:
-        'Quarterly (within 21 days of quarter end, except Integrated Filing timelines post-Dec 2024): Reg 13(3) Investor Grievance, Reg 27(2) Corporate Governance Report, Reg 31(1)(b) Shareholding Pattern; Reg 33 Financial Results within 45 days (Q1-Q3) and 60 days (Q4/Annual). Half-yearly: Reg 23(9) RPTs on same day as financial results; Reg 40(9)/7(3) annual certificates (30 days of FY end). Annual: Reg 34 Annual Report (same day as AGM notice dispatch), Reg 24A ASCR (60 days of FY end). HVDLEs = entities with listed NCDs having outstanding value >= Rs. 500 Cr (upgraded to Rs. 1,000 Cr threshold proposals/recent amendments), attracting Reg 15-27 governance!',
+        'Reg 33 Financials: 45 days (Q1-Q3), 60 days (Annual); Reg 24A ASCR: 60 days; Reg 44(3) Voting Results: 2 working days; Reg 31/27(2)/13(3) streamlined under Dec 2024 Integrated Filing (30/45/60 days). Delays attract SEBI SOP per-day fines & promoter demat freeze.',
       statutoryBasis:
-        'Regulations 7, 13, 15(1A), 23, 24A, 27, 31, 33, 34, 46, 52, 62 of SEBI (LODR) Regulations, 2015; SEBI SOP Circular on Non-Compliance.',
+        'SEBI LODR Reg 13, 15(1A), 23, 24A, 27, 31, 33, 34, 44, 46 | SOP Circular.',
       juniorAngle:
-        'Master the exact days: (1) Reg 31 Shareholding Pattern: 21 days from quarter end; (2) Reg 27(2) CG Report: 21 days from quarter end; (3) Reg 13(3) Investor Complaints: 21 days from quarter end; (4) Reg 44(3) Voting Results: within 2 working days of conclusion of GM; (5) Reg 33 Results: 45 days (Q1-Q3), 60 days (Annual); (6) Note SEBI Dec 2024 Integrated Filing reform: combines Investor Complaints, CG Report, RPTs, and Shareholding/Results into Integrated Filing (Governance) within 30 days and Integrated Filing (Financial) within 45/60 days! (7) Website updates u/r 46 within 2 working days of change.',
+        'Always verify SOP fine notices immediately—unpaid fines beyond 15 days trigger freezing of ALL promoter/promoter group demat accounts!',
       seniorAngle:
-        'Explain SEBI SOP Circular consequences: Delays trigger automatic per-day monetary fines by Stock Exchanges (e.g., Rs. 2,000 to Rs. 5,000/day depending on regulation), followed by freezing of promoter/promoter group demat accounts if unpaid/uncured for >15 days, and eventually suspension of trading! Also know Reg 17(11) & Reg 34(2)(f) BRSR (Business Responsibility and Sustainability Report) mandatory for Top 1,000 listed entities (with BRSR Core reasonable/limited assurance for Top 150/250+).',
+        'Implement Reg 34(2)(f) BRSR (Top 1,000 entities) and BRSR Core value-chain assurance schedules with Sustainability/Operations heads early.',
       redFlags:
-        'Quoting 15 days for Reg 27(2) CG Report (it was changed from 15 to 21 days in 2021, and now streamlined into 30 days under Integrated Filing!); quoting 48 hours for Reg 44(3) Voting Results (changed to 2 WORKING days in 2021!).'
+        'Quoting 15 days for CG Report or 48 hours for voting results; ignoring the Dec 2024 Integrated Filing consolidation.'
     },
     freeSource: 'SEBI (LODR) Regulations 2015 & SEBI SOP Circular (sebi.gov.in)'
   },
@@ -286,16 +480,33 @@ export const QUESTIONS_PART2 = [
       'What must the Audit Committee do before the resignation becomes effective?'
     ],
     answer: {
+      sectionsInvolved:
+        'Regulation 30 & Schedule III Part A Para A Clause 7A of SEBI (LODR) Regulations, 2015; SEBI Master Circular (incorporating CIR/CFD/CMD1/114/2019); Sections 139(8), 140(2) of Companies Act, 2013; Form ADT-3.',
+      stepByStep: [
+        'Reject generic "pre-occupation" resignation for listed entity: invoke SEBI Master Circular conditions immediately.',
+        'Apply the 45-Day Rule: Since resignation is 10 days before Q2 Audit Committee (or within/after 45 days of quarter end): if resigned <= 45 days from quarter end, auditor MUST issue Limited Review/Audit Report for that quarter before resigning; if > 45 days, for that quarter AND the next quarter! (If signed 3 quarters of a FY, must issue full FY Audit Report!).',
+        'Obtain mandatory Annexure A declaration from resigning auditor detailing exact reasons and confirming whether management denied information or restricted scope.',
+        'Disclose resignation + detailed reasons to Stock Exchanges within 24 hours u/r 30 Clause 7A.',
+        'Convene Audit Committee immediately to deliberate on resignation & Annexure A; submit Audit Committee\'s views to Stock Exchanges within 24 hours of AC meeting.',
+        'Ensure outgoing auditor files Form ADT-3 with ROC within 30 days u/s 140(2); Board fills casual vacancy within 30 days + GM approves within 3 months u/s 139(8)(i).'
+      ],
+      amendments: [
+        {
+          topic: 'Strict Exit Conditions on Listed Company Auditors (SEBI Circular Oct 18, 2019 & LODR Para A Clause 7A)',
+          earlier: 'Statutory auditors frequently quit listed companies mid-quarter citing "pre-occupation" right before adverse financial results without finishing Limited Review.',
+          now: 'SEBI barred casual resignations—enforcing the 45-day / 3-quarter completion lock, mandatory Annexure A non-cooperation disclosure, and public Audit Committee review within 24 hours.'
+        }
+      ],
       summary:
-        'NO—a listed entity cannot simply file "pre-occupation" and move on. Under SEBI Circular (CIR/CFD/CMD1/114/2019, incorporated in LODR Master Circular), if the auditor resigns within 45 days from the end of a quarter, they MUST issue the Limited Review/Audit Report for that quarter BEFORE resigning; if after 45 days, for that quarter AND the next quarter! Further, the auditor must sign Annexure A detailing exact reasons and confirming whether information was denied by management, and the Audit Committee must deliberate and give its views to Stock Exchanges.',
+        'NO—cannot accept vague "pre-occupation". Under SEBI Circular, auditor must sign current quarter (or current + next if >45 days; or full FY if 3 quarters signed) + submit Annexure A, and Audit Committee must report its views to Exchanges within 24 hrs.',
       statutoryBasis:
-        'Regulation 30 read with Schedule III Part A Para A Clause 7A of SEBI (LODR) Regulations, 2015; SEBI Circular dated Oct 18, 2019 (Master Circular); Section 140(2) of Companies Act, 2013 (Form ADT-3 within 30 days).',
+        'SEBI LODR Reg 30 Clause 7A | SEBI Master Circular | Sec 139(8), 140(2) | Form ADT-3.',
       juniorAngle:
-        'Filings & timelines: (1) Disclose auditor resignation to Stock Exchange within 24 hours u/r 30 with detailed reasons (Schedule III Para A Clause 7A); (2) Obtain Annexure A format from resigning auditor; (3) Place before Audit Committee, obtain Audit Committee views, and submit to Exchange immediately (not later than 24 hours after AC meeting); (4) Auditor files Form ADT-3 with ROC within 30 days u/s 140(2); (5) Fill casual vacancy by Board within 30 days AND approve by shareholders in GM within 3 months of Board recommendation u/s 139(8)(i).',
+        'Ensure incoming casual-vacancy auditor files ADT-1 within 15 days of GM ratification (within 3 months of Board recommendation).',
       seniorAngle:
-        'Boardroom crisis angle: Under the SEBI Circular, if the auditor has signed Limited Review for 3 quarters of a FY, they MUST issue the Audit Report for the full financial year before resigning! Moreover, if the auditor flags non-cooperation or restrictions on audit scope in Annexure A, Stock Exchanges and NFRA/SEBI immediately investigate. The CS must convene an urgent Audit Committee meeting, document management\'s full cooperation/responses, verify independence of the incoming auditor, and manage investor/proxy advisory communications.',
+        'If Annexure A flags management restriction or fraud u/s 143(12), notify NFRA/Board immediately and protect Audit Committee independence.',
       redFlags:
-        'Missing the 45-day rule (requiring limited review of current + next quarter if resigning after 45 days, or full FY audit if 3 quarters already signed!); forgetting ADT-3 (30 days) and Sec 139(8) casual vacancy GM ratification within 3 months.'
+        'Missing the 45-day and 3-quarter completion locks; forgetting ADT-3 (30 days) and GM ratification within 3 months.'
     },
     freeSource: 'SEBI LODR Master Circular (Resignation of Statutory Auditors) & Sec 139/140'
   },
@@ -313,16 +524,32 @@ export const QUESTIONS_PART2 = [
       'Can a newly listed company with post-issue capital > Rs. 4,000 Cr take longer than 3 years to reach 25% MPS?'
     ],
     answer: {
+      sectionsInvolved:
+        'Rules 19(2)(b) & 19A of Securities Contracts (Regulation) Rules, 1957 (SCRR); Regulation 38 of SEBI (LODR) Regulations, 2015; SEBI Master Circular on Achieving MPS (Feb 2023).',
+      stepByStep: [
+        'Identify the exact MPS restoration deadline under SCRR Rule 19A(2): 12 MONTHS from the date public shareholding fell below 25% due to Open Offer (NOT 3 years!).',
+        'Evaluate permitted SEBI MPS methods (no arbitrary off-market dumping!): Offer for Sale (OFS) through Stock Exchange (fastest, T+1/T+2), Qualified Institutions Placement (QIP), Rights/Bonus Issue (promoters forego entitlement), or capped open-market sale (2%/5% conditions).',
+        'Ensure 100% promoter shareholding is dematerialized and obtain Board/Shareholder approvals (if QIP/Rights).',
+        'Execute OFS/QIP with Merchant Banker and notify Stock Exchanges u/r 30 & Reg 31 Shareholding Pattern.',
+        'Prevent non-compliance sanctions: missing 12 months triggers Rs. 5,000/day fine (Rs. 10,000/day after 1 yr), freezing of ALL promoter demat accounts, freezing of excess voting rights/dividends, and ban on promoters/directors serving on other listed Boards!'
+      ],
+      amendments: [
+        {
+          topic: 'MPS Master Circular Expansion & Large-Cap IPO 5-Year Window (SCRR 2021 & SEBI Feb 2023 Circular)',
+          earlier: 'All fresh IPOs had 3 years to reach 25% MPS, and open-market sale limits were narrow.',
+          now: 'Very large IPOs (post-issue market cap > Rs. 1,00,000 Cr) get 5 years to reach 25% MPS (10% in 2 yrs); IBC Resolution Plan cos (<10% public) get 12 months for 10% & 3 years for 25%; SEBI Feb 2023 Master Circular added QIP/stock-exchange sale flexibilities.'
+        }
+      ],
       summary:
-        'Under Rule 19A of SCRR, 1957, if public shareholding falls below 25% post-listing (e.g., due to Open Offer), the promoter must restore 25% MPS within 12 MONTHS from the date of breach. Permitted SEBI methods include Offer for Sale (OFS) through Stock Exchange, Qualified Institutions Placement (QIP), Rights Issue / Bonus Issue (where promoters forego entitlement), or open market sale up to 2% (or 5% subject to conditions) per SEBI MPS Master Circular.',
+        'Under SCRR Rule 19A(2), Open Offer MPS breach must be cured back to 25% within 12 MONTHS via OFS, QIP, Rights/Bonus (foregone by promoter), or approved SEBI routes—else Rs. 5,000-10,000/day fines + promoter demat freeze apply.',
       statutoryBasis:
-        'Rule 19(2)(b) & Rule 19A of Securities Contracts (Regulation) Rules, 1957 (SCRR); Regulation 38 of SEBI (LODR) Regulations, 2015; SEBI Master Circular on Achieving Minimum Public Shareholding (MPS).',
+        'SCRR Rule 19(2)(b), 19A | SEBI LODR Reg 38 | SEBI MPS Master Circular.',
       juniorAngle:
-        'Note the different timelines under SCRR Rule 19A: (1) Open Offer breach by existing listed entity: 12 months; (2) Newly listed entity with <25% public float: 3 years from listing (or 5 years if post-issue market cap > Rs. 1,00,000 Cr, provided 10% achieved in 2 years!); (3) IBC Resolution Plan breach: if public shareholding falls below 10%, restore 10% within 12 months and 25% within 3 years.',
+        'Distinguish the 3 clocks: Fresh IPO = 3 yrs (5 yrs if >1L Cr mcap); Open Offer breach = 12 months; IBC Resolution Plan = 12m (10%) / 3 yrs (25%).',
       seniorAngle:
-        'Consequences of non-compliance (SEBI Circular): (a) Per-day fine (Rs. 5,000/day up to 1 year, Rs. 10,000/day thereafter); (b) Freezing of promoter/promoter group demat accounts AND freezing of voting rights & corporate benefits (dividend) on excess shares; (c) Restraint on promoters/directors from acting as director in any other listed company! For an MNC parent deciding between delisting vs MPS dilution: evaluate OFS (fast, 2-day settlement, no ICDR lock-in) vs QIP (fresh primary capital into Indian subsidiary) vs Voluntary Delisting u/r 21.',
+        'If the MNC parent actually prefers taking the company private rather than diluting below 75%, evaluate Voluntary Delisting (Reg 21) vs OFS—note SEBI allows a delisting offer or MPS dilution path within specific rules.',
       redFlags:
-        'Saying promoters have 3 years after an Open Offer breach (wrong—it is 12 months u/r 19A(2)! 3 years is only for fresh IPOs!); forgetting that promoters cannot just dump 7% on the open market casually without following SEBI\'s specific 2%/5% open-market cap conditions or using OFS.'
+        'Saying promoters have 3 years after an Open Offer breach; thinking promoters can freely sell 7% on the open market without OFS/SEBI MPS route compliance.'
     },
     freeSource: 'SCRR Rule 19A, SEBI LODR Reg 38 & SEBI MPS Circular (sebi.gov.in)'
   }

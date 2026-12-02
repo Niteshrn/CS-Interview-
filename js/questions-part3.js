@@ -1,5 +1,5 @@
 // Multi-Dimensional, MNC Subsidiary, Cross-Law & Senior Boardroom Strategy Questions
-// Covers Round 2, Round 3 (Partner / GC), and Round 4 (Leadership & Ethics)
+// Format: Sections/Regulations Involved -> Step-Wise Procedure -> Amendments (Earlier vs. Now) -> Summary -> Junior/Senior -> Red Flags
 
 export const QUESTIONS_PART3 = [
   {
@@ -16,16 +16,39 @@ export const QUESTIONS_PART3 = [
       'What happens if the Indian subsidiary misses filing Form FC-GPR within 30 days of allotment?'
     ],
     answer: {
+      sectionsInvolved:
+        'Sections 7, 10A, 42, 62, 149(3), 90 of Companies Act, 2013; FEMA (Non-debt Instruments) Rules, 2019; RBI Master Direction on Reporting under FEMA; PAS Rule 9B; Forms SPICe+, INC-20A, PAS-3, FC-GPR, FLA, BEN-2.',
+      stepByStep: [
+        'At Incorporation: Ensure at least ONE Director is a Resident Director u/s 149(3) (stayed in India >=182 days in FY; pro-rated in year of incorporation) — two German residents sitting in Munich CANNOT incorporate alone!',
+        'Apostille/Legalize German parent\'s Board resolution, COI, MOA/AOA subscriber sheets & foreign director KYC (Hague Apostille for Germany); file SPICe+ & obtain COI/PAN/TAN.',
+        'Obtain ISIN / Demat readiness u/r 9B of PAS Rules (a subsidiary is NEVER a Small Company u/s 2(85)!) and file Form INC-20A (Commencement of Business) within 180 days of incorporation BEFORE starting business or borrowing.',
+        'For Rs. 50 Cr Equity Infusion: Verify Automatic Route sectoral cap & Press Note 3 (land-bordering country check); obtain Valuation Certificate (DCF/internationally accepted method by CA/Merchant Banker/CMA — issue price >= Fair Value!).',
+        'Receive inward remittance in Indian bank via SWIFT; obtain FIRC & AD Bank KYC Report of remitter.',
+        'Allot equity shares via Board Resolution WITHIN 60 DAYS of receiving funds (both Sec 42 & FEMA NDI Rules enforce 60 days!); file Form PAS-3 (15/30 days) and credit shares in Demat.',
+        'Within 30 days of allotment: file RBI Form FC-GPR on FIRMS portal (if delayed, pay RBI Late Submission Fee / Compounding!). Also file Annual FLA Return by July 15 every year and BEN-2 (SBO) within 30 days of BEN-1.'
+      ],
+      amendments: [
+        {
+          topic: 'Mandatory Demat for ALL Subsidiaries (PAS Rule 9B, Oct 2023) & Resident Director Pro-Rata (2017/2020)',
+          earlier: 'Small foreign-owned private subsidiaries issued physical share certificates (SH-1), and Sec 149(3) tested 182 days in the "previous calendar year" (creating impossibility for newly incorporated cos!).',
+          now: 'Sec 149(3) tests 182 days in the current FY (proportionately in year of incorporation); and Rule 9B forces EVERY Indian subsidiary (regardless of tiny capital) to obtain ISIN, open foreign parent\'s Demat account, and issue/transfer shares strictly in Demat + file half-yearly PAS-6!'
+        },
+        {
+          topic: 'Press Note 3 Security Clearance (2020) & RBI LSF Formula Rationalization (Sept 2022)',
+          earlier: 'Automatic FDI applied regardless of parent country, and minor FC-GPR delays required lengthy RBI Compounding.',
+          now: 'Press Note 3 mandates prior Govt approval if beneficial owner is from a land-bordering country; RBI Master Direction introduced standardized Late Submission Fee (LSF) on FIRMS for delayed FC-GPR/FLA up to 3 years.'
+        }
+      ],
       summary:
-        'At incorporation (SPICe+), at least ONE director MUST be a "Resident Director" u/s 149(3) (stayed in India >=182 days during the financial year; pro-rated in year of incorporation), and foreign subscribers/directors need apostilled/notarized KYC & DSC (or DIR-3). Upon equity infusion: (1) File INC-20A (Commencement of Business) within 180 days BEFORE commencing business/borrowing; (2) Comply with FEMA NDI Rules 2019 (sector cap, pricing guideline—fair value >= DCF/internationally accepted method certified by CA/Merchant Banker/CMA); (3) Issue shares within 60 days u/s 42/62 (and FEMA 60 days!); (4) File PAS-3 within 15/30 days AND RBI Form FC-GPR on FIRMS portal within 30 days of allotment!',
+        'Need >=1 Resident Director u/s 149(3), INC-20A within 180 days, Rule 9B Demat/ISIN (subsidiaries are never Small Cos), FEMA Valuation >= Fair Value, allotment within 60 days, PAS-3 + RBI FC-GPR within 30 days, and Annual FLA by July 15.',
       statutoryBasis:
-        'Sections 10A, 149(3), 42, 62 of Companies Act, 2013; FEMA (Non-debt Instruments) Rules, 2019; RBI Master Direction on Reporting under FEMA; Forms SPICe+, INC-20A, PAS-3, FC-GPR, FLA.',
+        'Sec 10A, 42, 62, 149(3), 90 | FEMA NDI Rules 2019 | PAS Rule 9B | Forms SPICe+, INC-20A, PAS-3, FC-GPR, FLA, PAS-6.',
       juniorAngle:
-        'Operational MNC checklist: (1) Apostille/Consularize MOA/AOA subscriber sheets & Board resolution of German parent (Hague Convention apostille for Germany!); (2) Obtain KYC & DSC for foreign directors; (3) File INC-20A within 180 days of incorporation; (4) Get KYC report of remitter from AD Category-I bank before filing FC-GPR; (5) File Annual FLA (Foreign Liabilities and Assets) Return with RBI by July 15 every year (mandatory even if no fresh FDI came during the year!).',
+        'Warn foreign parents early: opening an Indian Demat account for a German parent requires PAN + KYC + Depository Participant onboarding (3-6 weeks) BEFORE share allotment!',
       seniorAngle:
-        'Multi-dimensional MNC traps: (a) Dual 60-day clock: Under FEMA NDI Rules, shares must be allotted within 60 days of receipt of remittance (else refunded within 15 days without prior RBI approval!); under Companies Act Sec 42, 60 days also applies—if missed, you risk compounding under BOTH FEMA (RBI) and ROC Adjudication! (b) If FC-GPR is filed after 30 days, RBI charges Late Submission Fee (LSF) as a formula based on amount and delay days (if not paid/ineligible, RBI Compounding applies); (c) Check Press Note 3 (PN3) declaration if any beneficial owner is from a land-bordering country (Security Clearance required!); (d) Ensure Sec 90 SBO assessment & BEN-2 filing within 30 days of parent structure review.',
+        'Coordinate the dual 60-day clock (FEMA + Companies Act): missing 60 days triggers BOTH ROC Adjudication u/s 42 AND RBI FEMA compounding.',
       redFlags:
-        'Forgetting the Resident Director requirement u/s 149(3) or thinking a German resident who visits India for 10 days qualifies; missing INC-20A (180 days) or RBI Annual FLA Return (July 15); forgetting FEMA Valuation Certificate even for a 100% WOS!'
+        'Saying two German directors can run an Indian subsidiary with no Resident Director; forgetting INC-20A (180 days) or FEMA Valuation even for a 100% WOS.'
     },
     freeSource: 'MCA Sec 10A, 149(3) & RBI Master Direction on Foreign Investment (rbi.org.in)'
   },
@@ -43,16 +66,33 @@ export const QUESTIONS_PART3 = [
       'What happens to the contract if the Audit Committee rejects ratification?'
     ],
     answer: {
+      sectionsInvolved:
+        'Regulations 23(1A), 23(2), 23(4) of SEBI (LODR) Regulations, 2015; Sections 177(4)(iv), 188 of Companies Act, 2013; Income Tax Act Sec 92 (Transfer Pricing); FEMA Current Account Rules.',
+      stepByStep: [
+        'HALT Execution Immediately: Inform US GC/CFO in writing that under Indian law (LODR Reg 23(2) & Sec 177), signing an RPT with US Parent WITHOUT prior Audit Committee (Independent Directors only!) approval is an immediate statutory violation regardless of arm\'s length pricing.',
+        'Insert "Indian Regulatory Condition Precedent" clause in Global MSA making Indian obligations effective ONLY upon Indian Audit Committee (and Shareholder, if material) approval.',
+        'Test 5% Brand/Royalty Threshold (Reg 23(1A)): Note that while 3% royalty alone is below 5%, aggregate ALL brand/royalty payments to related parties across the FY against 5% of annual consolidated turnover (and aggregate ALL US Parent RPTs against Rs. 1,000 Cr / 10% consolidated TO!).',
+        'Compile Evidence Dossier for Independent Directors & Proxy Advisors: Big 4 Transfer Pricing study (CUP/TNMM), cost-allocation keys, quantifiable ROI/revenue uplift in India, and peer MNC royalty benchmarks.',
+        'Obtain PRIOR Audit Committee ID approval -> if Material RPT or >5% Royalty, seek Shareholder approval where US Parent & ALL Related Parties are barred from voting TO APPROVE (Reg 23(4)).',
+        'If Audit Committee rejects ratification of an unapproved contract <= Rs. 1 Cr (or > Rs. 1 Cr): contract is voidable at Audit Committee\'s option u/s 177(4)(iv), and directors involved face indemnification liability.'
+      ],
+      amendments: [
+        {
+          topic: '5% Royalty Shareholder Trigger (Reg 23(1A), 2019) & Rs. 1 Cr Ratification Cap (Dec 2024)',
+          earlier: 'Brand/Royalty payments followed the general 10% materiality threshold, and no LODR ratification cap existed.',
+          now: 'Reg 23(1A) triggers mandatory shareholder vote (no RP voting in favor!) whenever brand/royalty payments exceed 5% of consolidated turnover; Dec 2024 LODR amendment permits ID ratification ONLY up to Rs. 1 Cr within 3 months!'
+        }
+      ],
       summary:
-        'Two hard statutory triggers govern this: (1) Under SEBI LODR Reg 23(1A), payments for brand usage or royalty to a related party exceeding 5% of annual consolidated turnover are DEEMED MATERIAL and require prior shareholder approval (with ALL related parties, including the US Parent, barred from voting in favor!); (2) Under Reg 23(2), EVERY RPT (even 3% royalty or IT cost allocation!) requires PRIOR approval of ONLY Independent Directors on the Audit Committee—regardless of whether it is Arm\'s Length or in the Ordinary Course of Business! Signing first without prior Audit Committee approval violates LODR Reg 23(2) and Sec 177.',
+        'Never allow US Parent signing before Indian Audit Committee ID pre-approval. Brand/Royalty >5% of consolidated turnover triggers Shareholder approval u/r 23(1A) where US Parent cannot vote in favor. Defuse proxy advisors with TP benchmarking and commercial ROI proof.',
       statutoryBasis:
-        'SEBI LODR Regulations 23(1A), 23(2), 23(4); Sections 177(4)(iv) & 188 of Companies Act, 2013; Income Tax Act Transfer Pricing (Sec 92); FEMA Current Account Rules.',
+        'SEBI LODR Reg 23(1A), 23(2), 23(4) | Sec 177, 188 | Income Tax Sec 92.',
       juniorAngle:
-        'Prepare the mandatory RPT dossier for Audit Committee (per SEBI Industry Standards Forum / Master Circular RPT disclosure format): nature/tenure/value of contract, % of consolidated & standalone turnover, justification of why it benefits the listed entity, Transfer Pricing benchmarking report (OECD/TNMM/CUP), and certification from CFO/CEO that terms are in interest of the listed entity.',
+        'Assemble full SEBI Industry Standards RPT checklist (tenure, % of parent & subsidiary turnover, valuation/TP report, CFO/CEO interest certification) before Audit Committee notice.',
       seniorAngle:
-        'Executive negotiation with Global HQ & Proxy Advisors: (1) Explain clearly to US GC/CFO that Indian law imposes personal liability on KMPs/CS and Exchange fines/enforcement if executed without prior ID approval—global master service agreements (MSAs) MUST include an "Indian Regulatory Condition Precedent" clause making effectivity subject to Audit Committee / Shareholder approval; (2) Address proxy advisor scrutiny proactively by documenting quantifiable commercial benefit to India (revenue growth, R&D access, global enterprise software savings), capping royalty, and presenting independent Big 4 benchmarking; (3) Note Dec 2024 LODR amendment: Audit Committee IDs may ratify an inadvertent RPT up to Rs. 1 Cr within 3 months subject to strict disclosures, NOT multi-crore planned parent MSAs!',
+        'Bridge US HQ expectations by educating global legal/tax early in the fiscal year so omnibus Audit Committee approvals cover recurring global IT/royalty allocations seamlessly.',
       redFlags:
-        'Citing the general 10%/Rs. 1,000 Cr threshold and forgetting the special 5% consolidated turnover threshold for Brand/Royalty under Reg 23(1A); allowing the US Parent to vote in favor of its own Material RPT.'
+        'Quoting only the general 10%/Rs. 1,000 Cr threshold and missing the special 5% Royalty rule u/r 23(1A); letting US Parent vote in favor of its own Material RPT.'
     },
     freeSource: 'SEBI LODR Reg 23(1A) & 23(2) (sebi.gov.in)'
   },
@@ -70,16 +110,33 @@ export const QUESTIONS_PART3 = [
       'What is the statutory auditor\'s reporting duty under Section 143(12) if fraud >= Rs. 1 Crore is suspected?'
     ],
     answer: {
+      sectionsInvolved:
+        'Sections 143(12), 177(9)-(10), 203, 205, 447 of Companies Act, 2013; Rule 13 of Audit & Auditors Rules, 2014 (Form ADT-4); SEBI LODR Reg 4(2)(f), 22, 30 & Schedule III Para A Clauses 6 & 17; SEBI (PIT) Reg 2015.',
+      stepByStep: [
+        'Refuse Unlawful Instruction Politely & Document Everything: As statutory KMP u/s 203 & 205, your duty is to the Board/Audit Committee—never suppress or delete whistleblower records.',
+        'Escalate Directly to Audit Committee Chairperson (Vigil Mechanism u/s 177(9) & LODR Reg 22); protect whistleblower identity and ensure MD/CFO are recused from investigation oversight.',
+        'Close Trading Window IMMEDIATELY under PIT Code of Conduct & log potential UPSI access inside SDD (Reg 3(5)).',
+        'Audit Committee appoints Independent Forensic Auditor; on initiation of forensic audit, disclose to Stock Exchanges within 24 hours under LODR Schedule III Para A Clause 17 (with reasons & forensic firm name) — and disclose final forensic report upon receipt!',
+        'Coordinate with Statutory Auditor u/s 143(12) + Rule 13: If fraud >= Rs. 1 Crore is suspected, Auditor reports to Board/Audit Committee within 2 days -> seeks Board reply within 45 days -> files Form ADT-4 with Central Government within 15 days thereafter (if < Rs. 1 Cr, report to Audit Committee in 2 days & disclose in Board Report).',
+        'Once prima facie KMP/Director fraud is established, disclose under LODR Schedule III Para A Clause 6 (no materiality rupee threshold!), notify D&O insurer, and initiate Board corrective/recovery steps.'
+      ],
+      amendments: [
+        {
+          topic: 'Mandatory Forensic Audit Disclosure (LODR Schedule III Para A Clause 17, Oct 2020)',
+          earlier: 'Listed companies kept internal forensic audits confidential until completion (or avoided disclosing altogether).',
+          now: 'Para A Clause 17 mandates Stock Exchange disclosure BOTH upon INITIATION of any forensic audit (to detect fraud/misappropriation/financial irregularities) AND upon receipt of final forensic audit report with key findings!'
+        }
+      ],
       summary:
-        'As CS & Compliance Officer, you report directly to the Board / Audit Committee on governance and cannot obey an unlawful instruction from the MD. Immediately: (1) Place the whistleblower complaint before the Audit Committee Chairperson (Vigil Mechanism u/s 177(9) & LODR Reg 22); (2) Lock down Trading Window under PIT Reg 9 / Schedule B (potential UPSI!); (3) Initiate an independent forensic investigation supervised solely by Independent Directors on the Audit Committee; (4) Comply with SEBI LODR Schedule III Para A Clause 17 (mandating disclosure of initiation of forensic audit & final forensic report!) and Clause 6 (fraud/default by promoter/director/KMP).',
+        'Report directly to Audit Committee Chair, recuse MD/CFO, seal Trading Window/SDD immediately, disclose forensic audit initiation u/r 30 Clause 17 (within 24 hrs) and KMP fraud u/r 30 Clause 6, and support Statutory Auditor\'s Sec 143(12) ADT-4 timeline.',
       statutoryBasis:
-        'Sections 143(12), 177(9)-(10), 203, 205, 447 of Companies Act, 2013; Rule 13 of Companies (Audit and Auditors) Rules, 2014 (Form ADT-4); SEBI LODR Reg 4(2)(f), 22, 30 & Schedule III Para A Clauses 6 & 17; SEBI (PIT) Reg 2015.',
+        'Sec 143(12), 177(9), 205, 447 | Audit Rule 13 (ADT-4) | LODR Reg 22, 30 Clauses 6 & 17.',
       juniorAngle:
-        'Key thresholds & disclosures: (1) Under Sec 143(12) + Rule 13, if Auditor suspects fraud involving >= Rs. 1 Crore by officers/employees, Auditor reports to Board/Audit Committee within 2 days -> seeks reply within 45 days -> reports to Central Government in Form ADT-4 within 15 days thereafter (for < Rs. 1 Cr, report to Audit Committee within 2 days and disclose in Board Report); (2) Under LODR Schedule III Para A Clause 17, initiation of forensic audit (by whatever name called) to detect misappropriation/fraud/financial irregularities MUST be disclosed within 24 hours (12 hours if internal decision? Wait—Clause 17 says within 24 hours of initiation/receipt of final report with reasons & entity conducting audit).',
+        'Memorize Sec 143(12) numbers: >= Rs. 1 Crore -> 2 days to Board/AC -> 45 days for reply -> 15 days to Central Govt (Form ADT-4).',
       seniorAngle:
-        'KMP & CS Personal Protection Strategy: (a) Document every communication in writing to the Audit Committee Chairperson & Lead Independent Director—never verbally absorb pressure from MD/CFO; (b) Under Sec 205, the CS\'s statutory duty is to report to the Board about compliance with the Act and ensure Board/Committee adherence to Secretarial Standards; (c) Ensure the MD & CFO recuse themselves from Audit Committee oversight of the investigation and have NO access to whistleblower identity or forensic working papers; (d) Check D&O liability insurance notification timelines; (e) Note that under LODR Reg 30 Para A Clause 6, fraud by KMP/Director/Promoter is DEEMED material (no rupee threshold!)—assess whether credible prima facie evidence exists vs unverified allegation before Exchange filing, while keeping SDD/Trading Window sealed immediately.',
+        'Keep every communication with the Audit Committee Chair and Lead ID in writing to establish clean KMP governance diligence under Sec 205 & Sec 447.',
       redFlags:
-        'Asking the MD/CFO to investigate a complaint against themselves; waiting until the forensic audit finishes to disclose (Clause 17 mandates disclosure upon INITIATION of forensic audit as well as final report!); forgetting immediate Trading Window closure under PIT.'
+        'Asking the accused MD/CFO to handle the inquiry; waiting until the forensic audit finishes to make the first Reg 30 disclosure; forgetting immediate Trading Window closure.'
     },
     freeSource: 'MCA Sec 143(12), 177(9), 205 & SEBI LODR Schedule III Para A Clause 6 & 17'
   },
@@ -97,16 +154,33 @@ export const QUESTIONS_PART3 = [
       'Who signs AOC-4 and MGT-7 while the company is under CIRP?'
     ],
     answer: {
+      sectionsInvolved:
+        'Sections 14, 17, 23, 30, 31 of Insolvency and Bankruptcy Code, 2016; SEBI LODR Regulations 15(2A), 15(2B) & Schedule III Para A Clause 16; MCA General Circular 08/2020; Form INC-28.',
+      stepByStep: [
+        'Recognize Legal Shift on Insolvency Commencement Date: Under IBC Sec 17, Board powers are SUSPENDED and vest in IRP/RP—HOWEVER, the company remains a going concern and ALL statutory ROC/SEBI compliances CONTINUE (Sec 17(2)(e))!',
+        'File NCLT CIRP Admission Order with ROC in Form INC-28 (MCA Circular 08/2020) linking the IRP/RP as authorized signatory on MCA V3 portal.',
+        'Disclose CIRP Admission & Milestones under LODR Schedule III Para A Clause 16 within 24 hours (IRP/RP appointment, CoC meeting counts, resolution plans received/approved/rejected).',
+        'Apply LODR Reg 15(2A) & (2B) Governance Exemptions during CIRP: Reg 17 (Board composition), Reg 18 (Audit Committee), Reg 19 (NRC), Reg 20 (SRC), and Reg 21 (RMC) do NOT apply during CIRP (RP discharges those roles).',
+        'Continue Mandatory Filings: Reg 30 disclosures, Reg 31 Shareholding Pattern, Reg 33 Financial Results, Reg 13(3), AOC-4, and MGT-7 (signed by IRP/RP + CS).',
+        'Upon NCLT Resolution Plan Approval u/s 31: Execute fast-track exemptions (SAST Reg 10(1)(da) Open Offer exemption, LODR Reg 31A(9) reclassification, SCRR Rule 19A MPS 12m/3yr cure).'
+      ],
+      amendments: [
+        {
+          topic: 'LODR Reg 15(2A)-(2B) & Schedule III Clause 16 (SEBI CIRP Amendments 2018 & 2021)',
+          earlier: 'Listed companies in CIRP technically defaulted on Reg 17-21 Board/Committee rules and SOP fines piled up because suspended Boards could not meet.',
+          now: 'SEBI inserted Reg 15(2A)-(2B) exempting Reg 17-21 during CIRP while requiring strict Schedule III Para A Clause 16 disclosure of every CoC/Resolution Plan step.'
+        }
+      ],
       summary:
-        'NO—statutory filings and listed compliance do NOT stop during CIRP! Under Sec 17 of IBC, the powers of the Board of Directors are SUSPENDED and vest in the IRP/RP, who manages the company as a going concern and must ensure compliance with all applicable laws (Sec 17(2)(e)). Under SEBI LODR Reg 15(2A) & (2B), Reg 17 (Board composition), 18 (Audit Committee), 19 (NRC), 20 (SRC), and 21 (RMC) do NOT apply during CIRP because the RP exercises Board/Committee powers—HOWEVER, Reg 30 event disclosures (including CIRP admission, CoC meetings, resolution plan filing), Reg 33 financial results, Reg 31 shareholding pattern, and ROC filings (AOC-4, MGT-7, INC-28) MUST continue!',
+        'NO—Sec 14 Moratorium does NOT stop ROC/SEBI filings! Board powers vest in IRP/RP (signed AOC-4/MGT-7 via INC-28); Reg 17-21 Board/Committee rules are exempt u/r 15(2A)/(2B) during CIRP, while Reg 30/31/33 & Clause 16 milestones remain mandatory.',
       statutoryBasis:
-        'Sections 14, 17, 23, 30, 31 of Insolvency and Bankruptcy Code, 2016; SEBI LODR Regulations 15(2A), 15(2B) & Schedule III Para A Clause 16; MCA General Circular 08/2020 (Filing by IRP/RP in INC-28).',
+        'IBC Sec 14, 17, 31 | SEBI LODR Reg 15(2A)-(2B), Clause 16 | MCA Circular 08/2020 (INC-28).',
       juniorAngle:
-        'Day-1 CIRP CS checklist: (1) File NCLT Admission Order in Form INC-28 with ROC (linking IRP/RP as authorized signatory in MCA V3 portal so they can file AOC-4/MGT-7); (2) Disclose CIRP admission & Schedule III Para A Clause 16 milestones (appointment of IRP/RP, number of CoC meetings, resolution plans received/approved/rejected) within 24 hours; (3) Continue Reg 31, Reg 33, Reg 27(2) (noting CIRP exemption for Board/Committees), and Reg 13(3); (4) Note that Sec 14 Moratorium bars suits/recovery/execution against corporate debtor, NOT statutory ROC/SEBI compliances!',
+        'File INC-28 immediately upon NCLT order so the IRP/RP\'s DSC is registered on MCA V3 before AOC-4/MGT-7 deadlines.',
       seniorAngle:
-        'Critical traps: (1) Once NCLT approves a Resolution Plan u/s 31 of IBC, note that SEBI ICDR / SAST / LODR give specific fast-track exemptions (e.g., SAST Reg 10(1)(da) Open Offer exemption, LODR Reg 31A(9) Promoter Reclassification exemption, SCRR Rule 19A MPS 10%-in-12-months / 25%-in-3-years timeline, and Companies Act Sec 230/62 deemed shareholder approval for Resolution Plan restructuring!); (2) What if an ID resigns during CIRP? They still must comply with Clause 7B confirmation, though Board powers remain suspended; (3) Remember the CS continues as KMP assisting the RP as a going concern unless terminated.',
+        'Coordinate post-NCLT Resolution Plan restructuring carefully—Sec 31 IBC carries deemed shareholder approval for capital reduction/fresh allotment without separate Sec 66/62 delays!',
       redFlags:
-        'Assuming Section 14 Moratorium suspends AOC-4, MGT-7, or SEBI Reg 30/33 filings (it does NOT—RP faces personal penalties & IBBI disciplinary action for non-compliance!); forgetting LODR Reg 15(2A)/(2B) exemptions for Board & Committees during CIRP.'
+        'Claiming Sec 14 Moratorium freezes ROC/SEBI filings; missing the Reg 15(2A)/(2B) exemption scope.'
     },
     freeSource: 'IBBI IBC 2016 (ibbi.gov.in) & SEBI LODR Reg 15(2A)-(2B) & Schedule III Clause 16'
   },
@@ -124,16 +198,33 @@ export const QUESTIONS_PART3 = [
       'What happens if the Board fails to call the EGM within 21 days of receiving the requisition?'
     ],
     answer: {
+      sectionsInvolved:
+        'Sections 100, 115, 169 of Companies Act, 2013; Rules 17 & 23 of Management & Administration Rules, 2014; SEBI LODR Reg 17(1C), 25(2A), 30; Cases: LIC v. Escorts, Invesco v. Zee.',
+      stepByStep: [
+        'Verify Requisition Validity u/s 100(2): Check BENPOS/MGT-1 to confirm requisitionists hold >=1/10th (here 11% >= 10%) of paid-up voting share capital on date of receipt, and requisition states matters clearly & is signed by requisitionists (Rule 17).',
+        'Advise Board Against Rejection: Per LIC v. Escorts & Invesco v. Zee, Board CANNOT sit in judgment over commercial wisdom of shareholders or refuse a numerically valid requisition unless resolution is patently unlawful/impossible.',
+        'Enforce 21-Day / 45-Day Statutory Clock (Sec 100(4)): Board MUST proceed within 21 DAYS of receipt of valid requisition to call EGM on a date NOT later than 45 DAYS from receipt!',
+        'Handle Special Notice (Sec 115 & 169): Since removal u/s 169 needs Special Notice (received >=14 days before GM), send notice of resolution + director\'s written representation to members at least 7 days before GM (or publish/read at meeting).',
+        'Warn of Sec 100(4)/(6) Consequence: If Board fails to act within 21 days, requisitionists themselves may call & hold EGM within 3 MONTHS of requisition date—and recover all reasonable expenses from defaulting directors\' remuneration!',
+        'Note Voting Thresholds: Removal u/s 169 needs Ordinary Resolution (>50%, UNLESS removing a re-appointed 2nd-term ID, which needs Special Resolution u/s 169(1) proviso!); appointing a new ID in a listed company needs Special Resolution u/r 25(2A).'
+      ],
+      amendments: [
+        {
+          topic: 'Special Resolution to Remove Re-Appointed ID (Companies Amendment Act, 2017 - Sec 169(1) Proviso)',
+          earlier: 'ALL directors could be removed by simple Ordinary Resolution u/s 169.',
+          now: 'An Independent Director re-appointed for a SECOND 5-year term u/s 149(10) can ONLY be removed by a SPECIAL RESOLUTION (75%) after giving opportunity of being heard!'
+        }
+      ],
       summary:
-        'The Board CANNOT reject a valid requisition meeting Sec 100(2) criteria (>=1/10th of paid-up share capital carrying voting rights). Under Sec 100(4), the Board MUST proceed within 21 days from receipt of valid requisition to call an EGM on a day NOT later than 45 days from receipt of requisition! If the Board fails to do so within 21 days, the requisitionists themselves may call and hold the EGM within 3 months from the date of requisition (at the company\'s expense, recoverable from defaulting directors u/s 100(6)!). Removal of a director u/s 169 requires Special Notice (Sec 115) at least 14 days before the meeting and Ordinary Resolution (plus opportunity of being heard!).',
+        'Board cannot reject a valid >=10% Sec 100 requisition: must act within 21 days to hold EGM within 45 days (else requisitionists hold it within 3 months at defaulting directors\' cost). Sec 169 removal needs Special Notice (Sec 115) + OR (or SR if 2nd-term ID).',
       statutoryBasis:
-        'Sections 100, 115, 169 of Companies Act, 2013; Rule 17 & 23 of Companies (Management and Administration) Rules, 2014; Secretarial Standard-2; Landmark Case: LIC v. Escorts Ltd. (Supreme Court) & Invesco v. Zee (Bombay HC).',
+        'Sec 100, 115, 169 | Management Rules 17, 23 | LODR Reg 25(2A), 30.',
       juniorAngle:
-        'Track the exact Sec 100 + Sec 115 + Sec 169 clocks: (1) Verify requisitionists hold >=10% paid-up voting capital as on date of receipt and requisition is signed by all requisitionists (Rule 17); (2) Board meets & calls EGM within 21 days (EGM date <= 45 days from requisition); (3) Send notice of Special Notice (Sec 115) & director\'s written representation to members at least 7 days before meeting (or read out at meeting); (4) Note: A director appointed by Proportional Representation (Sec 163) or NCLT (Sec 242) CANNOT be removed u/s 169!',
+        'Note exclusions from Sec 169 removal: directors appointed by Proportional Representation (Sec 163) or by NCLT (Sec 242).',
       seniorAngle:
-        'Case-law & Boardroom Strategy (Invesco v. Zee / LIC v. Escorts): The Board has NO power to sit in judgment over the commercial wisdom or legality of a shareholder\'s requisition at the threshold—unless the proposed resolution is patently illegal or impossible under law! In a listed entity: (a) Immediately assess SEBI LODR Reg 30 disclosure on receipt of valid requisition; (b) Note that under SEBI LODR Reg 17(1C) / 25(2A), if the activist proposes appointing an Independent Director, that requires a SPECIAL Resolution (75%), whereas removal of a director u/s 169 needs only an ORDINARY Resolution (>50%); (c) Ensure the company provides the Register of Members / e-voting platform cooperation if requisitionists call the EGM u/s 100(4), as blocking e-voting/venue invites strict NCLT/HC injunctions.',
+        'In a listed company, disclose receipt of valid Sec 100 requisition u/r 30, maintain neutral access to Register of Members / e-voting agency, and prepare proxy defense communication transparently.',
       redFlags:
-        'Confusing the 21-day Board action deadline with the 45-day outer EGM date; claiming removal of a director u/s 169 requires a Special Resolution (it requires Ordinary Resolution + Special Notice u/s 115—except removing an Independent Director re-appointed for a SECOND 5-year term u/s 149(10), which requires a Special Resolution u/s 169(1) first proviso!).'
+        'Mixing up 21-day Board action deadline with 45-day EGM deadline; claiming all director removals require Special Resolution.'
     },
     freeSource: 'MCA Sec 100, 115, 169 & Management Rules 2014'
   },
@@ -151,16 +242,31 @@ export const QUESTIONS_PART3 = [
       'What is a common Section 42 / Stamp Duty defect found in startup & mid-market cap tables?'
     ],
     answer: {
+      sectionsInvolved:
+        'Sections 42, 56, 62, 77, 90, 135, 164, 185, 186, 188 of Companies Act, 2013; PAS Rules 9A & 9B; Indian Stamp Act, 1899; FEMA NDI Rules 2019.',
+      stepByStep: [
+        'Pull independent MCA V3 Master Data, Index of Charges, and Signatory details directly from MCA portal to verify against VDR disclosures.',
+        'Reconcile Share Capital Chain (Authorized -> Issued -> Paid-up): Cross-check MOA, PAS-3/SH-7, Financial Statements, MGT-7, and Register of Members (MGT-1) for 100% tie-out.',
+        'Audit Top 8 Red Flags: (1) Sec 42 defects (PAS-4 before MGT-14, funds used before PAS-3); (2) Unpaid Stamp Duty on SH-4 transfers/certificates; (3) Unregistered Charges u/s 77; (4) Breached Sec 185/186 or unapproved Sec 188 RPTs; (5) Disqualified directors u/s 164(2) signing actions; (6) Missing FEMA FC-GPR / FLA filings; (7) Non-compliance with Rule 9A/9B Demat; (8) Unspent CSR liabilities u/s 135(7) & missing BEN-2.',
+        'Classify Findings into Deal Mechanics: (a) Condition Precedent (CP - fix BEFORE Closing money moves): defective title/missing stamp duty, Rule 9B ISIN/demat conversion, lender NOCs, curing Sec 185 or overdue FC-GPR/LSF; (b) Condition Subsequent (CS - 30-90 days post-Closing): DIR-12 for investor nominees, register updates, FC-TRS; (c) Specific Indemnity: historical CSR/ROC adjudication penalties.'
+      ],
+      amendments: [
+        {
+          topic: 'Mandatory Demat Rule 9B (Private Cos) & Uniform Stamp Duty via Depositories (2020 & 2023-2025)',
+          earlier: 'Private companies transferred shares physically on SH-4 with varying State Stamp Acts, and unlisted public/private cos had no demat mandate.',
+          now: 'Rule 9A (Unlisted Public) & Rule 9B (Non-Small Private Cos, deadline extended to June 30, 2025) mandate ISIN & demat transfers; Indian Stamp Act 2019 amendments (w.e.f. July 2020) standardized uniform Stamp Duty (0.015% transfer / 0.005% issue) collected through Depositories/RTA!'
+        }
+      ],
       summary:
-        'A sharp Secretarial DD focuses on title to shares, validity of past corporate actions, and hidden statutory liabilities. Top deal-breakers: (1) Sec 42 Private Placement defects (PAS-4 issued before MGT-14, funds used before PAS-3, missing Registered Valuer report); (2) Unpaid Stamp Duty on share certificates/transfers (Indian Stamp Act / State Stamp Acts—unstamped share transfers are void/inadmissible u/s 56(1)!); (3) Unregistered Charges u/s 77 or hidden pledges; (4) Breached Sec 185/186 limits or missing Sec 188/177 RPT approvals; (5) Disqualified directors u/s 164(2) signing resolutions/financials; (6) Missing FEMA FC-GPR / FLA filings on past foreign investments; (7) Non-dematerialization of shares (Rule 9A / 9B); (8) Pending ROC Adjudication / Sec 135 unspent CSR liabilities.',
+        'Check capital reconciliation, Sec 42 traps, SH-4 stamp duty, Sec 77 charges, Sec 185/188 approvals, Sec 164(2), FEMA FC-GPR/FLA, and Rule 9B Demat. Put title/voidability defects as CPs, routine filings as CSs, and historical penalties under Specific Indemnities.',
       statutoryBasis:
-        'Rule 9A & 9B of PAS Rules (Demat for Unlisted Public & Non-Small Private Companies!); Sections 42, 56, 77, 135, 164, 185, 186, 188 of Companies Act, 2013; Indian Stamp Act, 1899.',
+        'Sec 42, 56, 77, 135, 164, 185, 186, 188 | PAS Rules 9A/9B | Indian Stamp Act.',
       juniorAngle:
-        'How to run the VDR (Virtual Data Room) check: Reconcile Authorized -> Issued -> Paid-up Capital across MOA, PAS-3/SH-7, Financial Statements, MGT-7, and Register of Members (MGT-1); verify original signed Minutes Books (SS-1/SS-2 page numbering, signatures, date of signing); pull MCA Master Data, Index of Charges, and Signatory details directly from MCA V3 portal to cross-verify against VDR files.',
+        'Inspect physical Minutes Books for sequential page numbering, Chairperson signatures with date/place (SS-1/SS-2), and unfiled MGT-14s.',
       seniorAngle:
-        'Structuring findings into Transaction Documents (SPA/SHA): (a) Condition Precedent (CP - must be cured BEFORE Closing/money moves): Defective title/missing SH-4/stamp duty on seller\'s shares, demat conversion u/r 9B (mandatory for private companies other than small companies!), obtaining lender NOC u/s 180/loan agreements, rectifying Sec 185 violations or filing overdue FC-GPR/LSF; (b) Condition Subsequent (CS - post-closing 30-90 days): Updating statutory registers, filing DIR-12 for investor nominee directors, post-closing FC-TRS within 60 days; (c) Specific Indemnity: Historical unspent CSR penalties, legacy ROC adjudication exposure, or past tax/FEMA compounding costs.',
+        'Never bury a fatal title defect (like an unregistered/unstamped past share transfer or void Sec 42 allotment) in an Indemnity—make curing it a hard Condition Precedent before Closing!',
       redFlags:
-        'Treating all DD errors as equal instead of separating Void/Title defects (CPs) from minor procedural delays; forgetting Rule 9B (effective Sept 30, 2024—every Private Company other than a Small Company MUST dematerialize its securities and issue/transfer securities ONLY in demat form!).'
+        'Treating all DD defects identically; forgetting PAS Rule 9B demat compliance before PE share transfer/subscription.'
     },
     freeSource: 'MCA PAS Rules (Rule 9A, 9B), Companies Act 2013 & ICSI Secretarial Audit Manual'
   },
@@ -178,16 +284,33 @@ export const QUESTIONS_PART3 = [
       'Are all SEBI violations compoundable/settleable under the Settlement Regulations, 2018?'
     ],
     answer: {
+      sectionsInvolved:
+        'SEBI (Settlement Proceedings) Regulations, 2018 (Reg 3, 4, 5, Schedule II); Sections 15A-15HB, 15JB, 15T of SEBI Act, 1992; SEBI (Adjudication) Rules, 1995; SEBI LODR Reg 30 Schedule III Para A Clause 20.',
+      stepByStep: [
+        'Disclose SCN Immediately: Check LODR Schedule III Para A Clause 20 (material regulatory SCN/actions/penalties must be disclosed within 24 hours!).',
+        'Assess Reg 5 Exclusions: Verify violation does NOT have market-wide impact, uncompensated investor loss, serious fraud, or repetitive default barring settlement.',
+        'Evaluate Contest vs Settle: Contest on merits (inspect relied-upon documents -> written reply -> AO hearing -> SAT appeal within 45 days u/s 15T) if strong statutory defense exists; opt for Settlement to cap exposure & avoid adverse findings (settled WITHOUT admission or denial of guilt!).',
+        'File Settlement Application within 60 DAYS of SCN receipt (extendable +60 days with 25% higher fee) along with processing fee.',
+        'Appear before Internal Committee (IC) -> High Powered Advisory Committee (HPAC) -> Panel of Whole-Time Members (WTMs) -> pay Indicative Settlement Amount (Schedule II formula: Base Amount x Proceeding Conversion Factor x Aggravating/Mitigating factors).',
+        'Implement agreed non-monetary terms (if any, e.g. system audit/training) and disclose final Settlement Order u/r 30.'
+      ],
+      amendments: [
+        {
+          topic: 'Shortened 60-Day Window & Voluntary Pre-SCN Discount (SEBI Settlement Regs 2018 & 2022 Amendments)',
+          earlier: 'Settlement applications had wider filing windows without sharp escalation multipliers post-SCN.',
+          now: 'Hard 60-day clock from SCN receipt (+60 days condonable at +25% fee, barred once AO/WTM proceedings conclude or narrow exceptions); Schedule II strongly rewards suo motu/pre-SCN applications with lower Proceeding Conversion Factors!'
+        }
+      ],
       summary:
-        'Under SEBI (Settlement Proceedings) Regulations, 2018, a Settlement Application must be filed within 60 days of receipt of the SCN (extendable up to another 60 days by Panel/WTM on sufficient cause with 25% extra fee). Settlement lets the entity/KMP resolve civil enforcement proceedings WITHOUT admitting or denying findings of fact or guilt—crucial for protecting reputation, avoiding director disqualification worries, and capping monetary exposure—UNLESS the violation has market-wide impact, caused investor loss not made good, or involves serious fraud/repetitive defaults (Reg 5 exclusions).',
+        'File Settlement Application within 60 days of SCN receipt (unless Reg 5 barred). Settlement resolves proceedings WITHOUT admitting or denying guilt—ideal for technical/inadvertent Reg 30 or PIT Code lapses.',
       statutoryBasis:
-        'SEBI (Settlement Proceedings) Regulations, 2018 (Reg 3, 4, 5, Schedule II); Sections 15A to 15HB & 15JB of SEBI Act, 1992; SEBI (Procedure for Holding Inquiry and Imposing Penalties) Rules, 1995.',
+        'SEBI (Settlement Proceedings) Reg 2018 | SEBI Act Sec 15HB, 15JB, 15T | LODR Clause 20.',
       juniorAngle:
-        'Know the dual procedure: (1) Litigation track: Request inspection of relied-upon documents -> file detailed written reply to SCN -> attend personal hearing before Adjudicating Officer (AO) -> appeal AO order before SAT (Securities Appellate Tribunal) within 45 days u/s 15T; (2) Settlement track: File Settlement Application with processing fee within 60 days of SCN -> appear before Internal Committee (IC) -> High Powered Advisory Committee (HPAC) -> Panel of WTMs -> pay Indicative Settlement Amount (computed via Schedule II formula factoring Base Amount x Proceeding Conversion Factor x Aggravating/Mitigating factors!).',
+        'Track the two 60-day / 45-day clocks: 60 days from SCN for Settlement; 45 days from Adjudication Order to appeal before SAT u/s 15T.',
       seniorAngle:
-        'Decision matrix for GC / Board: (a) Contest on merits if there is a strong statutory defense (e.g., information was not UPSI/material under objective criteria, no trading occurred during window, or SEBI\'s SCN relies on retrospective interpretation); (b) Settle early (even suo motu BEFORE SCN! Under Schedule II, voluntary/pre-SCN settlement gives a lower Proceeding Conversion Factor, slashing the settlement amount vs post-SCN or post-appeal); (c) Beware Reg 5(2) non-settleable defaults (insider trading involving unlawful gains > certain gravity/market-wide fraud/failure to comply with previous SEBI orders) and verify mandatory disclosure of SCN/Settlement Order under LODR Reg 30 Schedule III Para A Clause 20!',
+        'Whenever you discover an inadvertent technical breach internally BEFORE SEBI notices, consider a suo motu pre-SCN Settlement Application to slash the Schedule II multiplier!',
       redFlags:
-        'Thinking Settlement means "admitting guilt" (Settlement Orders are explicitly "without admission or denial of guilt"); missing the 60-day window from SCN receipt; forgetting LODR Reg 30 Clause 20 disclosure of regulatory SCN/penalties!'
+        'Thinking Settlement equals admitting guilt; missing the 60-day SCN deadline; forgetting Reg 30 Clause 20 disclosure of the SCN.'
     },
     freeSource: 'SEBI (Settlement Proceedings) Regulations 2018 & SEBI Act 1992 (sebi.gov.in)'
   },
@@ -205,16 +328,34 @@ export const QUESTIONS_PART3 = [
       'What happens if a private company covered under Rule 9B tries to issue bonus/rights shares or register a share transfer without ISIN / demat?'
     ],
     answer: {
+      sectionsInvolved:
+        'Sections 2(85), 29(1A), 56 of Companies Act, 2013; Rule 9B (and Rule 9A) of Companies (PAS) Rules, 2014; Forms PAS-6, SH-4.',
+      stepByStep: [
+        'Test Small Company Exemption u/s 2(85): Small Company = Private Co with PSC <= Rs. 4 Cr AND TO <= Rs. 40 Cr—EXCEPT Holding Company, Subsidiary Company, Sec 8 Co, or Special Act Co. Therefore, EVERY Indian MNC subsidiary is covered by Rule 9B!',
+        'Amend AOA (if AOA restricts depository/demat holding) via Special Resolution + MGT-14.',
+        'Appoint RTA (Registrar & Share Transfer Agent) and execute Tripartite Agreement with NSDL and/or CDSL.',
+        'Obtain ISIN for every class of security (Equity, Preference, Debentures).',
+        'Facilitate Dematerialization: Ensure all Promoters, Directors, and KMPs convert 100% of their holdings into Demat BEFORE any fresh issue, buyback, bonus, or rights offer (note foreign parent needs Indian PAN + KYC + DP account!).',
+        'Enforce Transfer Lock: Once Rule 9B applies, NO physical share transfer (SH-4) can be registered—all transfers happen purely in Demat form.',
+        'File half-yearly Reconciliation of Share Capital Audit Report in Form PAS-6 within 60 days of each half-year end (May 30 & Nov 29), certified by PCS or PCA.'
+      ],
+      amendments: [
+        {
+          topic: 'Extension of Rule 9B Compliance to June 30, 2025 (MCA Notification Feb 12, 2025)',
+          earlier: 'PAS Rule 9B (inserted Oct 27, 2023) originally set Sept 30, 2024 as the deadline for all non-small private companies to obtain ISIN and dematerialize.',
+          now: 'MCA extended the compliance deadline for existing private companies (other than producer companies) from Sept 30, 2024 to June 30, 2025 via PAS Amendment Rules, Feb 2025—while newly incorporated/threshold-crossing companies get 18 months from FY end.'
+        }
+      ],
       summary:
-        'YES! Under Section 2(85) proviso of the Companies Act, 2013, a "Holding Company or a Subsidiary Company" CANNOT be a Small Company—regardless of how tiny its paid-up capital or turnover is! Therefore, EVERY Indian subsidiary (including a 100% MNC WOS, unless it is a Section 8 company or Govt company) is covered by Rule 9B of PAS Rules, 2014 (mandatory from Sept 30, 2024 / extended timeline up to June 30, 2025 via MCA notification): it MUST obtain ISIN, facilitate dematerialization of all existing securities, ensure all promoter/director/KMP holdings are dematerialized before any fresh issue/buyback, and file half-yearly Form PAS-6 within 60 days of each half-year!',
+        'YES—an Indian MNC subsidiary MUST comply with Rule 9B regardless of small turnover because Sec 2(85) excludes ALL holding/subsidiary companies from "Small Company" status. Obtain ISIN, demat promoter/director/KMP holdings, bar physical transfers, and file PAS-6 half-yearly.',
       statutoryBasis:
-        'Section 2(85) & Section 29(1A) of Companies Act, 2013; Rule 9B of Companies (Prospectus and Allotment of Securities) Rules, 2014 (inserted Oct 27, 2023, extended to June 30, 2025 for existing private cos); Form PAS-6.',
+        'Sec 2(85), 29(1A) | PAS Rule 9B (amended Feb 2025) | Form PAS-6.',
       juniorAngle:
-        'Step-by-step execution: (1) Amend AOA if AOA restricts demat/depositories; (2) Appoint RTA (Registrar & Share Transfer Agent) and execute Tripartite Agreement with NSDL/CDSL; (3) Obtain ISIN for every class of security (Equity, Preference, Debentures); (4) Ensure foreign parent / shareholders open Demat Accounts in India (note: foreign corporate shareholders need PAN + KYC + Depository Participant onboarding, which takes 3-6 weeks!); (5) File Form PAS-6 half-yearly (within 60 days of Sept 30 and March 31, certified by PCS/PCA).',
+        'Remember PAS-6 due dates: within 60 days of Sept 30 (by Nov 29) and March 31 (by May 30), certified by PCS/PCA.',
       seniorAngle:
-        'MNC & Big 4 advisory point: (1) Why foreign parents miss this: Many MNCs assume "private company with Rs. 1 Lakh capital = Small Company"—catching the Sec 2(85) subsidiary exclusion immediately prevents blocked capital infusions, blocked share transfers, and Sec 450 penalties! (2) Even if a shareholder doesn\'t convert physical shares to demat, the company STILL must get ISIN and cannot register any transfer (except transmission) or make any fresh issue/buyback/bonus until that subscriber/promoter/director/KMP\'s entire holding is in demat; (3) Also note Share Warrants issued prior to 2013 had to be converted/dematted under Rule 9(2)!',
+        'Start foreign parent Demat/PAN onboarding months ahead of any M&A closing or rights issue—foreign corporate KYC with Indian DPs is the #1 deal-closing bottleneck!',
       redFlags:
-        'Assuming a tiny Rs. 1 Lakh subsidiary of a US/German MNC is a "Small Company" (Sec 2(85) explicitly excludes ALL holding and subsidiary companies!); forgetting Form PAS-6 half-yearly filing.'
+        'Saying a tiny Rs. 1 Lakh subsidiary of a foreign MNC is a "Small Company"; forgetting half-yearly Form PAS-6.'
     },
     freeSource: 'MCA Sec 2(85), Sec 29 & PAS Rules Rule 9B (mca.gov.in)'
   },
@@ -232,16 +373,32 @@ export const QUESTIONS_PART3 = [
       'Give a structured alternative that solves the commercial objective legally without backdating.'
     ],
     answer: {
+      sectionsInvolved:
+        'Sections 118, 205, 447, 448, 449 of Companies Act, 2013; Company Secretaries Act, 1980 (Code of Conduct); Secretarial Standard-1.',
+      stepByStep: [
+        'Draw an Absolute, Calm Line: Refuse backdating unambiguously—explain that altering dates on Board Resolutions/Minutes is a criminal offence u/s 448/449 (false statement/evidence) & Sec 447, invalidates filings, and threatens CS ICSI license.',
+        'Reframe as Risk Protection: Position your refusal as protecting the MD, CFO, Directors, and Firm from personal criminal prosecution and rendering the underlying investment contract voidable.',
+        'Offer Lawful Commercial Alternative #1 (Ratification): Pass a current-dated Board Resolution expressly taking note of, confirming, and RATIFYING the execution of the investment agreement on the earlier date (and check if an existing general PoA/delegation u/s 179(3) already covered signing!).',
+        'Offer Lawful Alternative #2 (Honest Delay Cure): If a filing deadline passed, file transparently with additional fees/condonation rather than committing forgery.',
+        'Maintain Written Audit Trail: Send crisp, professional email summarizing statutory risk & approved Ratification solution to stakeholders / Audit Chair.'
+      ],
+      amendments: [
+        {
+          topic: 'Digital Audit Trails & MCA V3 / SDD Timestamp Enforcement (2021-2024)',
+          earlier: 'Physical signed resolutions were harder for regulators to timestamp-check.',
+          now: 'With DSC timestamps on MGT-14/PAS-3, electronic Board meeting logs, uneditable Accounting Audit Trails, and SDD timestamps, any backdated resolution is immediately exposed during ROC/SEBI/NFRA scrutiny!'
+        }
+      ],
       summary:
-        'Backdating a statutory Board Resolution or Minutes is forgery/false statement u/s 448 & 449 of the Companies Act, 2013, violates Secretarial Standard-1, and exposes the CS to personal criminal liability, imprisonment/fine, and ICSI professional misconduct cancellation of membership! You draw an absolute, calm, non-negotiable line against backdating—and immediately offer lawful commercial alternatives such as **Ratification** (passing a current-dated Board Resolution expressly ratifying prior actions taken by officers/authorized signatories) or **Effective Date** mechanics.',
+        'Never backdate (criminal offence u/s 448/449 & ICSI misconduct). Draw an absolute line while protecting leadership—and solve the commercial need lawfully via a current-dated **Ratification** Board Resolution or existing delegation check.',
       statutoryBasis:
-        'Sections 118, 205, 447, 448, 449 of Companies Act, 2013; ICSI Company Secretaries Act, 1980 (Code of Conduct); Secretarial Standard-1.',
+        'Sec 118, 205, 447, 448, 449 | ICSI Code of Conduct | SS-1.',
       juniorAngle:
-        'How to respond professionally even as a Junior CS: Never sign or upload a backdated MGT-14/PAS-3 or tamper with the Minutes Book. Escalate immediately to your Senior CS / Partner / Audit Chair with clear statutory facts ("Under Sec 448 and SS-1, dates on resolutions and digital signatures/SDD/ROC timestamps cannot be altered—doing so invalidates the filing and exposes the Directors and Company to Sec 448/447 action").',
+        'Never sign or upload a backdated MGT-14/PAS-3 even if pressured by seniors—escalate calmly in writing to your CS Head / Partner / Audit Chair.',
       seniorAngle:
-        'Executive Maturity Framework (3-step Big 4 / GC answer): (1) **Protect the Business & Directors**: Frame your refusal not as "I want to be difficult", but as "I am protecting the MD, Board, and Firm from personal Sec 448 prosecution and making the underlying transaction legally challengeable"; (2) **Provide the Lawful Fix**: Explain *Ratification* (Board passes resolution today taking note of and ratifying the execution of the agreement on the earlier date, or validating execution under existing general delegation of authority u/s 179(3) / Power of Attorney!)—plus disclose any technical delay honestly if a form deadline passed and pay standard/adjudication fee rather than committing fraud; (3) **Document Audit Trail**: Keep clear written advice on record.',
+        'Partners & GCs test two traits here: unshakeable statutory integrity AND problem-solving commercial maturity (bringing "Ratification" to the table immediately!).',
       redFlags:
-        'Saying "If it\'s only 10 days and no one gets hurt, I would check with the MD" (instant rejection in any Big 4/MNC ethics round!); failing to propose **Ratification** as the practical commercial alternative.'
+        'Saying "If it\'s only 10 days I\'d check with the MD"; failing to propose **Ratification** as the lawful fix.'
     },
     freeSource: 'MCA Sec 448, 449 & ICSI Code of Conduct (icsi.edu)'
   },
@@ -259,16 +416,31 @@ export const QUESTIONS_PART3 = [
       'What KPIs and controls do you put in place so the Board/Audit Committee has zero surprises?'
     ],
     answer: {
+      sectionsInvolved:
+        'Section 134(5)(f) (Directors Responsibility Statement) & Section 205 of Companies Act, 2013; SEBI LODR Regulation 17(3) (Board Compliance Review).',
+      stepByStep: [
+        'Days 1-30 (Diagnostic & Risk Triage): Pull MCA V3 Master Data, Index of Charges, and Exchange compliance status for all 35 entities; build Master Entity Matrix (CIN, RO, PSC, Turnover, Borrowings, Resident Director, ISIN/RTA, FEMA, AGM dates).',
+        'Prioritize Overdue Cures by Risk Tier: Tier 1 Red (Listed LODR/PIT/SDD, Sec 164(2) 3-yr default risk, FEMA FC-GPR/FLA); Tier 2 Amber (AOC-4/MGT-7/DPT-3/PAS-6/CSR); Tier 3 Green (internal statutory registers/minutes updates).',
+        'Days 31-60 (Rectify & Standardize): Clear the 4 overdue entities (file returns / prepare adjudication or LSF defenses); standardize SS-1/SS-2 agenda, notice, and minutes templates across all 35 entities; audit Rule 9B Demat & SBO (BEN-2) status.',
+        'Days 61-90 (Automate & Assure): Implement Compliance Management Software with automated alerts + Maker-Checker sign-offs across Finance (RPTs/CSR/FEMA), HR (ESOPs/POSH/DP list), and Legal (Reg 30 litigation); launch quarterly Traffic-Light Compliance Certificate Dashboard for Board u/r 17(3) & Sec 134(5)(f).'
+      ],
+      amendments: [
+        {
+          topic: 'MCA V3 Portal & System-Driven Exchange Compliance (2023-2025)',
+          earlier: 'Spreadsheets sufficed when filings were annual and penalties were modest.',
+          now: 'With MCA V3 role-based business user logins, automated SOP Exchange fines, daily backup/audit trail rules, and SDD-2 automation, manual spreadsheet tracking breaks down across multi-entity groups.'
+        }
+      ],
       summary:
-        'A structured 30-60-90 Day Risk-Based Governance Plan: **Days 1-30 (Diagnostic & Triage)**: Pull MCA V3 Master Data, Index of Charges, and Stock Exchange portal status for all 35 entities; classify overdue items by severity (Red: Listed LODR/PIT/SDD & Sec 164(2) disqualification risks & FEMA FC-GPR; Amber: AOC-4/MGT-7/DPT-3/PAS-6; Green: internal registers). **Days 31-60 (Cure & Standardize)**: Clear overdue filings/condonations/adjudication prep, centralize statutory calendars & standardized SS-1/SS-2 templates, verify SDD & Demat Rule 9B readiness. **Days 61-90 (Automate & Assure)**: Implement unified Compliance Management System/dashboards, quarterly Compliance Certificates from functional heads to Board (Reg 17(3)), and pre-audit health checks.',
+        'Execute a 30-60-90 Day Risk-Based Plan: Days 1-30 Diagnostic & Red/Amber/Green Triage -> Days 31-60 Cure Overdues & Standardize Templates -> Days 61-90 Automate Cross-Functional Maker-Checker Dashboards tied to Sec 134(5)(f) & LODR Reg 17(3).',
       statutoryBasis:
-        'SEBI LODR Regulation 17(3) (Board periodic review of compliance reports & rectification steps); Section 134(5)(f) (Directors Responsibility Statement on proper systems to ensure compliance); Section 205 (Functions of CS).',
+        'Sec 134(5)(f), 205 | SEBI LODR Reg 17(3).',
       juniorAngle:
-        'Show operational ownership: Create an entity-wise Master Compliance Tracker (CIN, Registered Office, Paid-up Capital, Turnover, Borrowings, Resident Director status, Statutory/Secretarial Auditor dates, AGM due dates, ISIN/RTA details, FEMA/SEBI applicability) so every threshold-based trigger (CSR, MGT-8, Sec 204, XBRL, Audit Committee, Rule 9B) is visible at a glance.',
+        'Show mastery of an entity-wise Compliance Tracker tracking threshold triggers (CSR, MR-3, MGT-8, XBRL, Audit Comm, Rule 9B) proactively.',
       seniorAngle:
-        'Show C-suite & Partner polish: Tie compliance directly to the Board\'s Directors Responsibility Statement u/s 134(5)(f) and SEBI LODR Reg 17(3). Implement a Maker-Checker sign-off workflow across Finance (RPTs, CSR, DPT-3, FEMA), HR (ESOPs, POSH Act annual return, KMP/DP changes), and Legal (litigation u/r 30), feeding into a quarterly "Traffic-Light Compliance Dashboard" presented to the Audit Committee.',
+        'Anchor your framework to the Board\'s Directors Responsibility Statement u/s 134(5)(f) and quarterly Reg 17(3) compliance assurance.',
       redFlags:
-        'Giving a vague answer like "I will read all files and work hard" without risk-prioritization (Listed PIT/LODR & Sec 164(2) disqualification risks MUST come before routine register updates!) or without tying back to Sec 134(5)(f) & LODR Reg 17(3).'
+        'Giving a generic answer without risk triage (Listed PIT/LODR & Sec 164(2) risks MUST be cured first!) or cross-functional Finance/HR integration.'
     },
     freeSource: 'MCA Sec 134(5)(f), 205 & SEBI LODR Reg 17(3)'
   }

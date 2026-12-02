@@ -607,6 +607,13 @@ select:focus, input[type="search"]:focus, textarea:focus {
   margin-bottom: 5px;
 }
 
+.ans-sections h4 { color: var(--primary); }
+.ans-steps h4 { color: var(--primary); }
+.ans-amendment {
+  background: var(--amber-soft);
+  border-color: transparent;
+}
+.ans-amendment h4 { color: var(--amber); }
 .ans-summary h4 { color: var(--success); }
 .ans-statute h4 { color: var(--primary); }
 .ans-junior h4 { color: var(--primary); }
@@ -616,6 +623,27 @@ select:focus, input[type="search"]:focus, textarea:focus {
 .ans-section p {
   font-size: 14px;
   line-height: 1.55;
+}
+
+.ans-steps-list {
+  padding-left: 20px;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.ans-steps-list li + li {
+  margin-top: 6px;
+}
+
+.amendment-item {
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+
+.amendment-item + .amendment-item {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed rgba(180, 83, 9, 0.25);
 }
 
 .ans-source {

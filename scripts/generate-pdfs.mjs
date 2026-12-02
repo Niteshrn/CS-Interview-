@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { QUESTIONS_PART1 } from '../js/questions-part1.js';
 import { QUESTIONS_PART2 } from '../js/questions-part2.js';
 import { QUESTIONS_PART3 } from '../js/questions-part3.js';
+import { QUESTIONS_PART4 } from '../js/questions-part4.js';
 import { FREE_SOURCES } from '../js/cheatsheets.js';
 import { buildQuestionsPdfBytes } from '../js/pdf-generator.js';
 
@@ -13,7 +14,7 @@ const outDir = path.join(rootDir, 'pdfs');
 
 fs.mkdirSync(outDir, { recursive: true });
 
-const ALL_QUESTIONS = [...QUESTIONS_PART1, ...QUESTIONS_PART2, ...QUESTIONS_PART3];
+const ALL_QUESTIONS = [...QUESTIONS_PART1, ...QUESTIONS_PART2, ...QUESTIONS_PART3, ...QUESTIONS_PART4];
 
 const booklets = [
   {
@@ -26,13 +27,13 @@ const booklets = [
     filename: 'CS-Companies-Act-2013-QA.pdf',
     title: 'Companies Act 2013, MCA Rules & SS-1/SS-2 Q&A',
     subtitle: 'Big Firm & MNC Technical and Scenario Questions',
-    questions: QUESTIONS_PART1
+    questions: ALL_QUESTIONS.filter((q) => q.category === 'Companies Act & Rules')
   },
   {
     filename: 'CS-SEBI-Regulations-QA.pdf',
     title: 'SEBI Listed Entity Compliances Q&A Booklet',
     subtitle: 'LODR 2015, PIT 2015, SAST 2011, ICDR 2018, Buyback & Delisting',
-    questions: QUESTIONS_PART2
+    questions: ALL_QUESTIONS.filter((q) => q.category === 'SEBI Regulations')
   },
   {
     filename: 'CS-Senior-Boardroom-MNC-QA.pdf',

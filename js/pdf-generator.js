@@ -213,7 +213,49 @@ export function buildQuestionsPdfBytes({ title, subtitle, questions, freeSources
       });
     }
 
-    // Answer Sections
+    // Answer Sections (Sections Involved -> Step-Wise -> Amendments -> Summary -> Angles -> Red Flags)
+    if (q.answer.sectionsInvolved) {
+      writeWrappedBlock({
+        label: 'SECTIONS, RULES, REGULATIONS & FORMS INVOLVED:',
+        text: q.answer.sectionsInvolved,
+        font: 'F1',
+        size: 9,
+        leading: 12.5,
+        maxChars: 95,
+        labelColor: [0.09, 0.25, 0.45]
+      });
+    }
+
+    if (Array.isArray(q.answer.stepByStep) && q.answer.stepByStep.length > 0) {
+      const stepsText = q.answer.stepByStep.map((s, i) => `${i + 1}. ${s}`).join('\n');
+      writeWrappedBlock({
+        label: 'STEP-WISE EXECUTION PROCEDURE:',
+        text: stepsText,
+        font: 'F1',
+        size: 9,
+        leading: 12.5,
+        maxChars: 93,
+        labelColor: [0.08, 0.22, 0.42],
+        indent: 4
+      });
+    }
+
+    if (Array.isArray(q.answer.amendments) && q.answer.amendments.length > 0) {
+      const amdText = q.answer.amendments
+        .map((a) => `* [AMENDMENT] ${a.topic}: Earlier: ${a.earlier} | Now: ${a.now}`)
+        .join('\n');
+      writeWrappedBlock({
+        label: 'LATEST AMENDMENTS (EARLIER vs. NOW):',
+        text: amdText,
+        font: 'F1',
+        size: 9,
+        leading: 12.5,
+        maxChars: 93,
+        labelColor: [0.58, 0.3, 0.02],
+        indent: 4
+      });
+    }
+
     writeWrappedBlock({
       label: 'EXECUTIVE ANSWER SUMMARY:',
       text: q.answer.summary,
@@ -224,15 +266,17 @@ export function buildQuestionsPdfBytes({ title, subtitle, questions, freeSources
       labelColor: [0.05, 0.42, 0.25]
     });
 
-    writeWrappedBlock({
-      label: 'STATUTORY BASIS, RULES, FORMS & TIMELINES:',
-      text: q.answer.statutoryBasis,
-      font: 'F1',
-      size: 9,
-      leading: 12.5,
-      maxChars: 95,
-      labelColor: [0.09, 0.25, 0.45]
-    });
+    if (q.answer.statutoryBasis && q.answer.statutoryBasis !== q.answer.sectionsInvolved) {
+      writeWrappedBlock({
+        label: 'STATUTORY BASIS & TIMELINES:',
+        text: q.answer.statutoryBasis,
+        font: 'F1',
+        size: 9,
+        leading: 12.5,
+        maxChars: 95,
+        labelColor: [0.09, 0.25, 0.45]
+      });
+    }
 
     writeWrappedBlock({
       label: 'JUNIOR CS EXECUTION ANGLE:',

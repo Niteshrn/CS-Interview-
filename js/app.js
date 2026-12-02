@@ -1,10 +1,11 @@
 import { QUESTIONS_PART1 } from './questions-part1.js';
 import { QUESTIONS_PART2 } from './questions-part2.js';
 import { QUESTIONS_PART3 } from './questions-part3.js';
+import { QUESTIONS_PART4 } from './questions-part4.js';
 import { FREE_SOURCES, CHEAT_SHEETS } from './cheatsheets.js';
 import { buildQuestionsPdfBytes } from './pdf-generator.js';
 
-const ALL_QUESTIONS = [...QUESTIONS_PART1, ...QUESTIONS_PART2, ...QUESTIONS_PART3];
+const ALL_QUESTIONS = [...QUESTIONS_PART1, ...QUESTIONS_PART2, ...QUESTIONS_PART3, ...QUESTIONS_PART4];
 
 const STORAGE_KEY = 'cs_chamber_state_v1';
 
@@ -142,14 +143,43 @@ document.querySelectorAll('.nav-btn, .mobile-nav-btn').forEach((btn) => {
 
 // --- Render Answer HTML ---
 function buildAnswerHtml(q) {
+  const sectionsText = q.answer.sectionsInvolved || q.answer.statutoryBasis;
+  const stepsHtml =
+    Array.isArray(q.answer.stepByStep) && q.answer.stepByStep.length > 0
+      ? `<div class="ans-section ans-steps">
+          <h4>Step-Wise Procedure</h4>
+          <ol class="ans-steps-list">
+            ${q.answer.stepByStep.map((step) => `<li>${escapeHtml(step)}</li>`).join('')}
+          </ol>
+        </div>`
+      : '';
+
+  const amendmentsHtml =
+    Array.isArray(q.answer.amendments) && q.answer.amendments.length > 0
+      ? `<div class="ans-section ans-amendment">
+          <h4>Latest Amendments (Earlier vs. Now)</h4>
+          ${q.answer.amendments
+            .map(
+              (a) => `<div class="amendment-item">
+                <strong>${escapeHtml(a.topic)}:</strong>
+                <span><strong>Earlier:</strong> ${escapeHtml(a.earlier)}</span> |
+                <span><strong>Now:</strong> ${escapeHtml(a.now)}</span>
+              </div>`
+            )
+            .join('')}
+        </div>`
+      : '';
+
   return `
+    <div class="ans-section ans-sections">
+      <h4>Sections, Rules, Regulations &amp; Forms Involved</h4>
+      <p>${escapeHtml(sectionsText)}</p>
+    </div>
+    ${stepsHtml}
+    ${amendmentsHtml}
     <div class="ans-section ans-summary">
       <h4>Executive Answer Summary (30-Sec Pitch)</h4>
       <p>${escapeHtml(q.answer.summary)}</p>
-    </div>
-    <div class="ans-section ans-statute">
-      <h4>Statutory Basis, Rules, Forms &amp; Timelines</h4>
-      <p>${escapeHtml(q.answer.statutoryBasis)}</p>
     </div>
     <div class="ans-section ans-junior">
       <h4>Junior CS Execution Perspective</h4>
@@ -467,6 +497,9 @@ function getFilteredLibrary() {
         q.subtopic,
         q.round,
         q.interviewerPrompt,
+        q.answer.sectionsInvolved || '',
+        (q.answer.stepByStep || []).join(' '),
+        (q.answer.amendments || []).map((a) => `${a.topic} ${a.earlier} ${a.now}`).join(' '),
         q.answer.summary,
         q.answer.statutoryBasis,
         q.answer.juniorAngle,
