@@ -5,6 +5,8 @@ import { QUESTIONS_PART1 } from '../js/questions-part1.js';
 import { QUESTIONS_PART2 } from '../js/questions-part2.js';
 import { QUESTIONS_PART3 } from '../js/questions-part3.js';
 import { QUESTIONS_PART4 } from '../js/questions-part4.js';
+import { QUESTIONS_PART5 } from '../js/questions-part5.js';
+import { QUESTIONS_PART6 } from '../js/questions-part6.js';
 import { FREE_SOURCES } from '../js/cheatsheets.js';
 import { buildQuestionsPdfBytes } from '../js/pdf-generator.js';
 
@@ -14,7 +16,14 @@ const outDir = path.join(rootDir, 'pdfs');
 
 fs.mkdirSync(outDir, { recursive: true });
 
-const ALL_QUESTIONS = [...QUESTIONS_PART1, ...QUESTIONS_PART2, ...QUESTIONS_PART3, ...QUESTIONS_PART4];
+const ALL_QUESTIONS = [
+  ...QUESTIONS_PART1,
+  ...QUESTIONS_PART2,
+  ...QUESTIONS_PART3,
+  ...QUESTIONS_PART4,
+  ...QUESTIONS_PART5,
+  ...QUESTIONS_PART6
+];
 
 const booklets = [
   {

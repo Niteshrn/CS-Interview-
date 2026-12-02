@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cs-chamber-v2';
+const CACHE_NAME = 'cs-chamber-v3';
 const ASSETS = [
   './',
   './index.html',
@@ -9,6 +9,8 @@ const ASSETS = [
   './js/questions-part2.js',
   './js/questions-part3.js',
   './js/questions-part4.js',
+  './js/questions-part5.js',
+  './js/questions-part6.js',
   './js/cheatsheets.js',
   './js/pdf-generator.js',
   './js/app.js'

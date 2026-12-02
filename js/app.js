@@ -2,10 +2,19 @@ import { QUESTIONS_PART1 } from './questions-part1.js';
 import { QUESTIONS_PART2 } from './questions-part2.js';
 import { QUESTIONS_PART3 } from './questions-part3.js';
 import { QUESTIONS_PART4 } from './questions-part4.js';
+import { QUESTIONS_PART5 } from './questions-part5.js';
+import { QUESTIONS_PART6 } from './questions-part6.js';
 import { FREE_SOURCES, CHEAT_SHEETS } from './cheatsheets.js';
 import { buildQuestionsPdfBytes } from './pdf-generator.js';
 
-const ALL_QUESTIONS = [...QUESTIONS_PART1, ...QUESTIONS_PART2, ...QUESTIONS_PART3, ...QUESTIONS_PART4];
+const ALL_QUESTIONS = [
+  ...QUESTIONS_PART1,
+  ...QUESTIONS_PART2,
+  ...QUESTIONS_PART3,
+  ...QUESTIONS_PART4,
+  ...QUESTIONS_PART5,
+  ...QUESTIONS_PART6
+];
 
 const STORAGE_KEY = 'cs_chamber_state_v1';
 

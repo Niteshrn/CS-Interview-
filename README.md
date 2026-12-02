@@ -4,7 +4,7 @@ A **100% free, zero-subscription, mobile-first Progressive Web App (PWA)** and o
 
 ## What Is Included
 - **Mock Interview Mode**: Simulates Rounds 1 to 4 (Technical Screening -> Compliance Scenarios -> Partner/Boardroom Crisis -> Leadership & Ethics) with countdown timer, free browser voice read-aloud (`SpeechSynthesis`), optional voice dictation, follow-up cross-questions, and self-assessment tracking.
-- **Q&A Answer Bank**: 70 multi-dimensional questions covering **Companies Act, 2013 + MCA Rules + Secretarial Standards (SS-1 & SS-2)**, **SEBI Regulations (LODR, PIT, SAST, ICDR, Buyback, Delisting, SBEB, NCS, PFUTP)**, and **MNC / FEMA / IBC / Forensic / Boardroom Governance**—each structured with **Sections & Forms Involved**, **Step-Wise Procedure**, **Latest Amendments (Earlier vs. Now)**, **Executive Summary**, **Junior Execution Angle**, **Senior Strategic Angle**, and **Interview Red Flags**.
+- **Q&A Answer Bank**: 102 multi-dimensional questions covering **Companies Act, 2013 + MCA Rules + Secretarial Standards (SS-1 to SS-4)**, **SEBI Regulations (LODR, PIT, SAST, ICDR, Buyback, Delisting, SBEB, NCS, PFUTP, SSE, SCORES 2.0)**, and **MNC / FEMA / IBC / Cross-Border Mergers / Forensic / Boardroom Governance**—each structured with **Sections & Forms Involved**, **Step-Wise Procedure**, **Latest Amendments (Earlier vs. Now)**, **Executive Summary**, **Junior Execution Angle**, **Senior Strategic Angle**, and **Interview Red Flags**.
 - **Offline PDF Generator & Ready-Made PDF Booklets**:
   - Generate and download custom `.pdf` booklets directly inside the app on your phone or laptop (100% offline).
   - Pre-generated PDF booklets are also available in the `pdfs/` folder:
