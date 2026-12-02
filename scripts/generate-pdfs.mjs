@@ -9,6 +9,8 @@ import { QUESTIONS_PART5 } from '../js/questions-part5.js';
 import { QUESTIONS_PART6 } from '../js/questions-part6.js';
 import { QUESTIONS_PART7 } from '../js/questions-part7.js';
 import { QUESTIONS_PART8 } from '../js/questions-part8.js';
+import { QUESTIONS_PART9 } from '../js/questions-part9.js';
+import { QUESTIONS_PART10 } from '../js/questions-part10.js';
 import { FREE_SOURCES } from '../js/cheatsheets.js';
 import { buildQuestionsPdfBytes } from '../js/pdf-generator.js';
 
@@ -26,7 +28,9 @@ const ALL_QUESTIONS = [
   ...QUESTIONS_PART5,
   ...QUESTIONS_PART6,
   ...QUESTIONS_PART7,
-  ...QUESTIONS_PART8
+  ...QUESTIONS_PART8,
+  ...QUESTIONS_PART9,
+  ...QUESTIONS_PART10
 ];
 
 const booklets = [
@@ -63,6 +67,12 @@ const booklets = [
     questions: ALL_QUESTIONS.filter(
       (q) => q.level === 'Junior CS' || q.level === 'Both (Multi-Level)'
     )
+  },
+  {
+    filename: 'CS-HR-Situational-Interview-QA.pdf',
+    title: 'CS HR, Ethics & Situation-Based Interview Pack',
+    subtitle: 'Round 4 Behavioral, Career Pitch, Salary & Crisis Scenarios',
+    questions: ALL_QUESTIONS.filter((q) => q.category === 'HR, Ethics & Situation Round')
   }
 ];
 

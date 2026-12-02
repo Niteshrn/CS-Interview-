@@ -100,6 +100,20 @@ export const CHEAT_SHEETS = [
     ]
   },
   {
+    id: 'notes-corrections',
+    title: 'Corrections & Trap Alerts Found in Your Study Notes',
+    rows: [
+      { item: 'IDs & Women Director (Sec 149)', rule: 'Use "OR" (NOT "AND"!) between PSC / Turnover / Borrowings; Unlisted ID borrowings = STRICTLY "> Rs. 50 Cr" (exempt WOS/JV/Dormant).' },
+      { item: 'Secretarial Audit (Sec 204)', rule: 'Public Co threshold is "PSC >= 50 Cr OR Turnover >= 250 Cr" (NOT AND!). PCS limit = 10 audits + 5 if Peer Reviewed (15 max).' },
+      { item: 'Shorter Notice GM (Sec 101)', rule: 'AGM = >=95% members entitled to vote; EGM = MAJORITY in number + >=95% of paid-up voting capital (NOT 95% headcount!).' },
+      { item: 'Rights Issue, Bonus & Sec 197', rule: 'Rights Issue min period = 7 days u/r 12A (not 15); Bonus = OR (no MGT-14 unless AOA demands SR); >11% u/s 197 = SR ONLY (CG approval abolished 2018!).' },
+      { item: 'INC-27, STK-2, SH-4 & Sec 233', rule: 'INC-27 = 15 days (not 30); Strike-Off = STK-2 to C-PACE (STK-1 is ROC notice); Transfer = SH-4 (SH-6 is ESOP Register); Normal merger = Sec 230-232 (not Sec 432).' },
+      { item: 'LLP Audit, Closure & Conversion', rule: 'LLP Audit = Contribution > Rs. 25 LAKH or Turnover > Rs. 40 LAKH (NOT Crore!); Closure = Form 24; Conversion to Co = URC-1 + URC-2 ad.' },
+      { item: 'FEMA FC-TRS & FSSAI Tiers', rule: 'FC-TRS = Resident <-> NON-RESIDENT transfer (NOT Resident-to-Resident!). FSSAI = Basic <= Rs. 12 Lakh, State <= Rs. 20 Cr, Central > Rs. 20 Cr (not 1.5/50 Cr).' },
+      { item: 'SEBI LODR Dec 2024 & Slabs', rule: 'Reg 7(3) & 40(9) OMITTED Dec 2024; Reg 42 Record Date = 3 working days (not 7); RMC Reg 21 gap = 210 days (not 180); Reg 27 applies to ALL non-exempt cos; Reg 23 turnover slab typo fixed: 40,000 Cr (not 4,000 Cr).' }
+    ]
+  },
+  {
     id: 'rounds',
     title: 'Multi-Round Big Firm & MNC Interview Playbook',
     rows: [
