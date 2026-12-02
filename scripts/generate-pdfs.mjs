@@ -7,6 +7,8 @@ import { QUESTIONS_PART3 } from '../js/questions-part3.js';
 import { QUESTIONS_PART4 } from '../js/questions-part4.js';
 import { QUESTIONS_PART5 } from '../js/questions-part5.js';
 import { QUESTIONS_PART6 } from '../js/questions-part6.js';
+import { QUESTIONS_PART7 } from '../js/questions-part7.js';
+import { QUESTIONS_PART8 } from '../js/questions-part8.js';
 import { FREE_SOURCES } from '../js/cheatsheets.js';
 import { buildQuestionsPdfBytes } from '../js/pdf-generator.js';
 
@@ -22,7 +24,9 @@ const ALL_QUESTIONS = [
   ...QUESTIONS_PART3,
   ...QUESTIONS_PART4,
   ...QUESTIONS_PART5,
-  ...QUESTIONS_PART6
+  ...QUESTIONS_PART6,
+  ...QUESTIONS_PART7,
+  ...QUESTIONS_PART8
 ];
 
 const booklets = [
