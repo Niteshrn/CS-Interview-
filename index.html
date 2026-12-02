@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#13294b" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>CS Interview Chamber — Companies Act 2013 &amp; SEBI Prep</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="./icon.svg" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand">
+          <div class="brand-badge">CS</div>
+          <div>
+            <h1>CS Interview Chamber</h1>
+            <p class="subtitle">Companies Act 2013 • SEBI • MNC &amp; Big Firm Prep</p>
+          </div>
+        </div>
+        <div class="header-stats">
+          <div class="readiness-pill" id="readinessPill" title="Questions marked Mastered">
+            <span class="dot"></span>
+            <span id="readinessText">0 / 42 Mastered</span>
+          </div>
+          <button class="icon-btn" id="themeToggleBtn" aria-label="Toggle dark mode" title="Toggle Dark/Light Theme">
+            <span id="themeIcon">◐</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Desktop Navigation -->
+      <nav class="desktop-nav" aria-label="Main sections">
+        <button class="nav-btn active" data-tab="interview">Mock Interview</button>
+        <button class="nav-btn" data-tab="library">Q&amp;A Answer Bank</button>
+        <button class="nav-btn" data-tab="pdfs">PDF Booklets</button>
+        <button class="nav-btn" data-tab="resources">Cheat Sheets &amp; Free Sources</button>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- TAB 1: MOCK INTERVIEW SIMULATOR -->
+      <section id="tab-interview" class="tab-panel active">
+        <div class="card setup-card" id="interviewSetupCard">
+          <div class="card-head">
+            <div>
+              <h2>Configure Interview Round</h2>
+              <p class="muted">Simulate Big 4, Top Law Firm &amp; Listed MNC multi-round interviews</p>
+            </div>
+            <span class="badge badge-free">100% Free &amp; Offline</span>
+          </div>
+
+          <div class="filters-grid">
+            <label class="field">
+              <span>Experience Track</span>
+              <select id="simLevel">
+                <option value="ALL">All Levels (Junior + Senior CS)</option>
+                <option value="Junior CS">Junior / Executive CS (0-3 yrs)</option>
+                <option value="Senior CS">Senior CS / KMP / Head of Compliance</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Interview Round</span>
+              <select id="simRound">
+                <option value="ALL">Full Multi-Round Mix (Rounds 1-4)</option>
+                <option value="Round 1: Statutory & Technical">Round 1: Statutory &amp; Technical</option>
+                <option value="Round 2: Scenario & Compliance">Round 2: Scenario &amp; Compliance</option>
+                <option value="Round 3: Partner / Boardroom">Round 3: Partner / Boardroom Crisis</option>
+                <option value="Round 4: Leadership & Ethics">Round 4: Leadership &amp; Ethics</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Syllabus Domain</span>
+              <select id="simCategory">
+                <option value="ALL">All Domains (Companies Act + SEBI + MNC)</option>
+                <option value="Companies Act & Rules">Companies Act 2013 &amp; MCA Rules</option>
+                <option value="SEBI Regulations">SEBI Regulations (LODR, PIT, SAST, ICDR)</option>
+                <option value="MNC & Boardroom Strategy">MNC, FEMA, IBC &amp; Boardroom Strategy</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Answer Timer</span>
+              <select id="simTimerSetting">
+                <option value="0">No Timer (Self-Paced)</option>
+                <option value="120">2 Minutes (Rapid Screening)</option>
+                <option value="300" selected>5 Minutes (Partner Deep-Dive)</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="setup-actions">
+            <button class="btn btn-primary btn-lg" id="startInterviewBtn">Start Mock Interview</button>
+            <button class="btn btn-outline" id="weakOnlyBtn">Drill Needs-Review Only</button>
+          </div>
+        </div>
+
+        <!-- Active Interview Stage -->
+        <div class="card interview-stage hidden" id="interviewStage">
+          <div class="stage-meta">
+            <div class="chips" id="stageChips"></div>
+            <div class="stage-controls-top">
+              <span class="timer-chip" id="timerDisplay">05:00</span>
+              <button class="btn btn-xs btn-outline" id="endSessionBtn">Change Setup</button>
+            </div>
+          </div>
+
+          <div class="interviewer-box">
+            <div class="interviewer-header">
+              <div class="interviewer-avatar" aria-hidden="true">GC</div>
+              <div>
+                <div class="interviewer-name" id="interviewerPersona">Big Firm Partner / General Counsel</div>
+                <div class="interviewer-sub" id="questionProgressText">Question 1 of 10</div>
+              </div>
+              <div class="voice-controls">
+                <button class="btn btn-xs btn-soft" id="speakQuestionBtn" title="Read question aloud (Free Browser Voice)">
+                  Speak Q
+                </button>
+                <button class="btn btn-xs btn-soft hidden" id="stopSpeakBtn">Stop</button>
+              </div>
+            </div>
+            <blockquote class="question-prompt" id="stagePrompt"></blockquote>
+          </div>
+
+          <!-- User Practice Pad -->
+          <div class="practice-pad">
+            <div class="pad-header">
+              <label for="userDraftInput">Your Rehearsal Notes / Spoken Outline</label>
+              <button class="btn btn-xs btn-soft hidden" id="micDictateBtn" title="Dictate your answer using free browser microphone">
+                Mic Dictate
+              </button>
+            </div>
+            <textarea
+              id="userDraftInput"
+              rows="4"
+              placeholder="Outline your statutory sections, timelines, forms, and Junior/Senior strategy before checking the model answer..."
+            ></textarea>
+          </div>
+
+          <!-- Interactive Action Buttons -->
+          <div class="stage-actions">
+            <button class="btn btn-amber" id="revealFollowupBtn">Reveal Follow-Up Cross-Questions</button>
+            <button class="btn btn-primary" id="revealAnswerBtn">Show Model Answer &amp; Rubric</button>
+          </div>
+
+          <!-- Follow-up Panel -->
+          <div class="followup-box hidden" id="followupBox">
+            <h3>Interviewer Follow-Up Probes</h3>
+            <ul id="followupList"></ul>
+          </div>
+
+          <!-- Model Answer Panel -->
+          <div class="answer-box hidden" id="stageAnswerBox"></div>
+
+          <!-- Self-Assessment & Navigation -->
+          <div class="stage-footer">
+            <div class="rating-group">
+              <span class="rating-label">Rate your recall:</span>
+              <button class="btn btn-xs btn-danger-soft" data-rate="review">Needs Review</button>
+              <button class="btn btn-xs btn-amber-soft" data-rate="partial">Partial</button>
+              <button class="btn btn-xs btn-success-soft" data-rate="mastered">Mastered</button>
+            </div>
+            <div class="nav-pair">
+              <button class="btn btn-outline" id="prevQuestionBtn">Previous</button>
+              <button class="btn btn-primary" id="nextQuestionBtn">Next Question</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 2: Q&A ANSWER BANK -->
+      <section id="tab-library" class="tab-panel">
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2>Complete Q&amp;A Answer Bank</h2>
+              <p class="muted">Search by section, regulation, e-form (e.g. MGT-14, Reg 30, SDD, 188, Rule 9B)</p>
+            </div>
+            <button class="btn btn-sm btn-primary" id="exportFilteredPdfBtn">Export Filtered PDF</button>
+          </div>
+
+          <div class="search-row">
+            <input
+              type="search"
+              id="librarySearch"
+              placeholder="Search sections, forms, topics (e.g. Sec 42, Reg 23, PAS-3, SBO, PIT)..."
+            />
+          </div>
+
+          <div class="filter-bar">
+            <select id="libCategory">
+              <option value="ALL">All Categories</option>
+              <option value="Companies Act & Rules">Companies Act &amp; Rules</option>
+              <option value="SEBI Regulations">SEBI Regulations</option>
+              <option value="MNC & Boardroom Strategy">MNC &amp; Boardroom</option>
+            </select>
+            <select id="libLevel">
+              <option value="ALL">All Levels</option>
+              <option value="Junior CS">Junior CS</option>
+              <option value="Senior CS">Senior CS</option>
+              <option value="Both (Multi-Level)">Both (Multi-Level)</option>
+            </select>
+            <select id="libStatus">
+              <option value="ALL">All Progress</option>
+              <option value="unseen">Unseen</option>
+              <option value="review">Needs Review</option>
+              <option value="partial">Partial</option>
+              <option value="mastered">Mastered</option>
+              <option value="bookmarked">Bookmarked</option>
+            </select>
+          </div>
+
+          <div class="result-count" id="libraryCount">Showing 42 questions</div>
+        </div>
+
+        <div id="libraryList" class="qa-list"></div>
+      </section>
+
+      <!-- TAB 3: PDF BOOKLETS STUDIO -->
+      <section id="tab-pdfs" class="tab-panel">
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2>Offline PDF Study Booklets</h2>
+              <p class="muted">Generate and download real A4 PDFs directly on your phone or laptop — 100% free, zero internet needed.</p>
+            </div>
+          </div>
+
+          <div class="pdf-grid">
+            <div class="pdf-card">
+              <div class="pdf-tag">Complete Pack</div>
+              <h3>Master Compendium (All Q&amp;As)</h3>
+              <p>Every Companies Act 2013, MCA Rules, SEBI &amp; MNC question with model answers, follow-ups &amp; free sources.</p>
+              <button class="btn btn-primary btn-block" data-pdf-preset="all">Download Master PDF</button>
+            </div>
+
+            <div class="pdf-card">
+              <div class="pdf-tag">MCA &amp; Secretarial</div>
+              <h3>Companies Act 2013 &amp; Rules</h3>
+              <p>Sec 42, 62, 68, 90 (SBO), 135 (CSR), 164/167, 173/175, 185/186, 188, 197, 204, 230-233, 241, 454.</p>
+              <button class="btn btn-primary btn-block" data-pdf-preset="ca">Download Companies Act PDF</button>
+            </div>
+
+            <div class="pdf-card">
+              <div class="pdf-tag">Listed Entity</div>
+              <h3>SEBI Listed Compliances</h3>
+              <p>SEBI LODR (Reg 17-31A, 23, 24, 30), PIT &amp; SDD, SAST Takeover Code, ICDR, Buyback, Delisting &amp; MPS.</p>
+              <button class="btn btn-primary btn-block" data-pdf-preset="sebi">Download SEBI PDF</button>
+            </div>
+
+            <div class="pdf-card">
+              <div class="pdf-tag">Senior / Partner</div>
+              <h3>Senior CS &amp; MNC Boardroom</h3>
+              <p>Round 3 &amp; 4 crisis scenarios, FEMA interplay, IBC CIRP, Whistleblower/Fraud, DD &amp; SEBI Settlement.</p>
+              <button class="btn btn-primary btn-block" data-pdf-preset="senior">Download Senior/MNC PDF</button>
+            </div>
+
+            <div class="pdf-card">
+              <div class="pdf-tag">Junior / Exec</div>
+              <h3>Junior CS &amp; Statutory Filings</h3>
+              <p>Foundational forms, clear-day notice math, SS-1/SS-2, AOC-4, MGT-7, CHG-1, Rule 9B &amp; LODR calendar.</p>
+              <button class="btn btn-primary btn-block" data-pdf-preset="junior">Download Junior CS PDF</button>
+            </div>
+
+            <div class="pdf-card">
+              <div class="pdf-tag">Personalized</div>
+              <h3>My Bookmarked &amp; Weak Q&amp;As</h3>
+              <p>Custom revision booklet containing only questions you bookmarked or marked "Needs Review / Partial".</p>
+              <button class="btn btn-amber btn-block" data-pdf-preset="revision">Download My Revision PDF</button>
+            </div>
+          </div>
+
+          <div class="note-banner">
+            <strong>Tip for Phones:</strong> Downloaded PDFs open directly in your phone's built-in PDF viewer (Chrome/Files on Android, Safari/Files on iOS) for offline reading anytime!
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 4: CHEAT SHEETS & FREE SOURCES -->
+      <section id="tab-resources" class="tab-panel">
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2>High-Yield Interview Cheat Sheets</h2>
+              <p class="muted">Last-minute revision tables for thresholds, deadlines &amp; interview rounds</p>
+            </div>
+          </div>
+          <div id="cheatSheetsContainer" class="cheatsheets-stack"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2>100% Free Official Government &amp; ICSI Sources</h2>
+              <p class="muted">Zero paid subscriptions required — verify bare text directly from regulators</p>
+            </div>
+          </div>
+          <div id="freeSourcesList" class="sources-grid"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2>Use on Your Phone (100% Free)</h2>
+            </div>
+          </div>
+          <ol class="phone-guide">
+            <li><strong>Install as App (PWA):</strong> When opened in Chrome (Android) or Safari (iOS), tap <em>Share / Menu &rarr; Add to Home Screen</em>. It installs like a native app and works completely offline!</li>
+            <li><strong>From Your Laptop via Free Wi-Fi:</strong> Run <code>node server.mjs</code> in the project folder and open the printed <code>http://192.168.x.x:8080</code> URL on your phone browser.</li>
+            <li><strong>Free Cloud Hosting (\$0 forever):</strong> Upload this folder to GitHub Pages, Netlify Drop, or Cloudflare Pages for free so you can access it anywhere over mobile data.</li>
+          </ol>
+        </div>
+      </section>
+    </main>
+
+    <!-- Mobile Bottom Tab Navigation -->
+    <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+      <button class="mobile-nav-btn active" data-tab="interview">
+        <span class="m-icon">🎙</span>
+        <span>Interview</span>
+      </button>
+      <button class="mobile-nav-btn" data-tab="library">
+        <span class="m-icon">📚</span>
+        <span>Q&amp;A Bank</span>
+      </button>
+      <button class="mobile-nav-btn" data-tab="pdfs">
+        <span class="m-icon">📄</span>
+        <span>PDFs</span>
+      </button>
+      <button class="mobile-nav-btn" data-tab="resources">
+        <span class="m-icon">⚖</span>
+        <span>Sources</span>
+      </button>
+    </nav>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

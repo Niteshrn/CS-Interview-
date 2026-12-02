@@ -1,0 +1,10 @@
+{
+  "name": "cs-interview-chamber",
+  "version": "1.0.0",
+  "description": "Free mobile-first Company Secretary interview simulator, Q&A answer bank, and offline PDF generator.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "build-pdfs": "node scripts/generate-pdfs.mjs"
+  }
+}

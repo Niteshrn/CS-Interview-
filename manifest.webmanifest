@@ -1,0 +1,18 @@
+{
+  "name": "CS Interview Chamber — Companies Act & SEBI Prep",
+  "short_name": "CS Prep",
+  "description": "Free mobile-first Company Secretary mock interviewer, Q&A answer bank, and offline PDF generator for Big Firm & MNC interviews.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#13294b",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
